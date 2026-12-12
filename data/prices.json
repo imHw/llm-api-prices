@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T15:29:37.580Z",
+  "updatedAt": "2026-12-12T14:57:32.058Z",
   "fx": {
-    "rate": 6.688236,
-    "updatedAt": "Fri, 11 Dec 2026 00:02:31 +0000"
+    "rate": 6.692041,
+    "updatedAt": "Sat, 12 Dec 2026 00:02:32 +0000"
   },
   "unit": "CNY / 1M tokens",
   "sources": [
@@ -79,7 +79,7 @@
           "name": "DeepSeek R1",
           "cachedInput": 0.94,
           "input": 3.68,
-          "output": 14.65,
+          "output": 14.66,
           "kind": "usd",
           "sourceKey": "deepseek/deepseek-r1"
         },
@@ -117,8 +117,8 @@
         {
           "name": "GLM-5.3",
           "cachedInput": 1.74,
-          "input": 9.36,
-          "output": 29.43,
+          "input": 9.37,
+          "output": 29.44,
           "kind": "usd",
           "sourceKey": "zai/glm-5.3"
         },
@@ -126,7 +126,7 @@
           "name": "GLM-5.3 Flash",
           "cachedInput": 0.2,
           "input": 1,
-          "output": 3.34,
+          "output": 3.35,
           "kind": "usd",
           "sourceKey": "zai/glm-5.3-flash"
         },
@@ -134,7 +134,7 @@
           "name": "GLM-5 Turbo",
           "cachedInput": 1.61,
           "input": 8.03,
-          "output": 26.75,
+          "output": 26.77,
           "kind": "usd",
           "sourceKey": "novita/zai-org/glm-5-turbo"
         },
@@ -150,23 +150,31 @@
           "name": "GLM-5",
           "cachedInput": 1.34,
           "input": 6.69,
-          "output": 21.4,
+          "output": 21.41,
           "kind": "usd",
           "sourceKey": "zai/glm-5"
+        },
+        {
+          "name": "GLM-5.4",
+          "cachedInput": 1.74,
+          "input": 9.37,
+          "output": 29.44,
+          "kind": "usd",
+          "sourceKey": "zai/glm-5.4"
         },
         {
           "name": "GLM-5v Turbo",
           "cachedInput": 1.61,
           "input": 8.03,
-          "output": 26.75,
+          "output": 26.77,
           "kind": "usd",
           "sourceKey": "zai/glm-5v-turbo"
         },
         {
           "name": "GLM-5.1",
           "cachedInput": 1.74,
-          "input": 9.36,
-          "output": 29.43,
+          "input": 9.37,
+          "output": 29.44,
           "kind": "usd",
           "sourceKey": "zai/glm-5.1"
         },
@@ -174,47 +182,47 @@
           "name": "GLM-5 Code",
           "cachedInput": 2.01,
           "input": 8.03,
-          "output": 33.44,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "zai/glm-5-code"
         },
         {
           "name": "GLM-4.7",
           "cachedInput": 0.74,
-          "input": 4.01,
-          "output": 14.71,
+          "input": 4.02,
+          "output": 14.72,
           "kind": "usd",
           "sourceKey": "zai/glm-4.7"
         },
         {
           "name": "GLM-4.6",
           "cachedInput": 0.74,
-          "input": 4.01,
-          "output": 14.71,
+          "input": 4.02,
+          "output": 14.72,
           "kind": "usd",
           "sourceKey": "zai/glm-4.6"
         },
         {
           "name": "GLM-4.5",
           "cachedInput": null,
-          "input": 4.01,
-          "output": 14.71,
+          "input": 4.02,
+          "output": 14.72,
           "kind": "usd",
           "sourceKey": "zai/glm-4.5"
         },
         {
           "name": "GLM-4.5v",
           "cachedInput": null,
-          "input": 4.01,
-          "output": 12.04,
+          "input": 4.02,
+          "output": 12.05,
           "kind": "usd",
           "sourceKey": "zai/glm-4.5v"
         },
         {
           "name": "GLM-4.5 X",
           "cachedInput": null,
-          "input": 14.71,
-          "output": 59.53,
+          "input": 14.72,
+          "output": 59.56,
           "kind": "usd",
           "sourceKey": "zai/glm-4.5-x"
         },
@@ -230,7 +238,7 @@
           "name": "GLM-4.5 Airx",
           "cachedInput": null,
           "input": 7.36,
-          "output": 30.1,
+          "output": 30.11,
           "kind": "usd",
           "sourceKey": "zai/glm-4.5-airx"
         },
@@ -260,24 +268,24 @@
         {
           "name": "Kimi K2.7 Code",
           "cachedInput": 1.27,
-          "input": 6.35,
-          "output": 26.75,
+          "input": 6.36,
+          "output": 26.77,
           "kind": "usd",
           "sourceKey": "moonshot/kimi-k2.7-code"
         },
         {
           "name": "Kimi K2.6",
           "cachedInput": 1.07,
-          "input": 6.35,
-          "output": 26.75,
+          "input": 6.36,
+          "output": 26.77,
           "kind": "usd",
           "sourceKey": "moonshot/kimi-k2.6"
         },
         {
           "name": "Kimi K2.5",
           "cachedInput": 0.67,
-          "input": 4.01,
-          "output": 20.06,
+          "input": 4.02,
+          "output": 20.08,
           "kind": "usd",
           "sourceKey": "moonshot/kimi-k2.5"
         },
@@ -285,15 +293,15 @@
           "name": "Kimi K3.1 Pro",
           "cachedInput": 1.34,
           "input": 13.38,
-          "output": 66.88,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "moonshot/kimi-k3.1-pro"
         },
         {
           "name": "Kimi K3.1 Pro Highspeed",
           "cachedInput": 1.34,
-          "input": 26.75,
-          "output": 133.76,
+          "input": 26.77,
+          "output": 133.84,
           "kind": "usd",
           "sourceKey": "moonshot/kimi-k3.1-pro-highspeed"
         }
@@ -316,7 +324,7 @@
           "name": "Qwen 3.8 Flash",
           "cachedInput": 0.11,
           "input": 1,
-          "output": 3.14,
+          "output": 3.15,
           "kind": "usd",
           "sourceKey": "dashscope/qwen3.8-flash"
         },
@@ -324,7 +332,7 @@
           "name": "Qwen 3.7 Plus",
           "cachedInput": 0.38,
           "input": 1.89,
-          "output": 7.54,
+          "output": 7.55,
           "kind": "usd",
           "sourceKey": "aihubmix/qwen3.7-plus"
         },
@@ -348,7 +356,7 @@
           "name": "Qwen 3 Coder",
           "cachedInput": null,
           "input": 2.01,
-          "output": 10.03,
+          "output": 10.04,
           "kind": "usd",
           "sourceKey": "dashscope/qwen-coder"
         },
@@ -356,7 +364,7 @@
           "name": "Qwen Coder",
           "cachedInput": null,
           "input": 2.01,
-          "output": 10.03,
+          "output": 10.04,
           "kind": "usd",
           "sourceKey": "dashscope/qwen-coder"
         },
@@ -371,8 +379,8 @@
         {
           "name": "Qwen Max",
           "cachedInput": 2.14,
-          "input": 10.7,
-          "output": 42.8,
+          "input": 10.71,
+          "output": 42.83,
           "kind": "usd",
           "sourceKey": "dashscope/qwen-max"
         },
@@ -385,74 +393,18 @@
           "sourceKey": "dashscope/qwen-plus-2025-01-25"
         },
         {
-          "name": "Qwen Turbo",
-          "cachedInput": null,
-          "input": 0.33,
-          "output": 1.34,
-          "kind": "usd",
-          "sourceKey": "dashscope/qwen-turbo"
-        },
-        {
-          "name": "Qwen 3 Next 80b A3b Instruct",
-          "cachedInput": null,
-          "input": 1,
-          "output": 8.03,
-          "kind": "usd",
-          "sourceKey": "dashscope/qwen3-next-80b-a3b-instruct"
-        },
-        {
-          "name": "Qwen 3 Next 80b A3b Thinking",
-          "cachedInput": null,
-          "input": 1,
-          "output": 8.03,
-          "kind": "usd",
-          "sourceKey": "dashscope/qwen3-next-80b-a3b-thinking"
-        },
-        {
-          "name": "Qwen 3 Vl 235b A22b Instruct",
-          "cachedInput": null,
-          "input": 2.68,
-          "output": 10.7,
-          "kind": "usd",
-          "sourceKey": "dashscope/qwen3-vl-235b-a22b-instruct"
-        },
-        {
-          "name": "Qwen 3 Vl 235b A22b Thinking",
-          "cachedInput": null,
-          "input": 2.68,
-          "output": 26.75,
-          "kind": "usd",
-          "sourceKey": "dashscope/qwen3-vl-235b-a22b-thinking"
-        },
-        {
-          "name": "Qwen 3 Vl 32b Instruct",
-          "cachedInput": null,
-          "input": 1.07,
-          "output": 4.28,
-          "kind": "usd",
-          "sourceKey": "dashscope/qwen3-vl-32b-instruct"
-        },
-        {
-          "name": "Qwen 3 Vl 32b Thinking",
-          "cachedInput": null,
-          "input": 1.07,
-          "output": 19.2,
-          "kind": "usd",
-          "sourceKey": "dashscope/qwen3-vl-32b-thinking"
-        },
-        {
           "name": "Qwen 3.7 Max",
-          "cachedInput": 3.34,
-          "input": 16.72,
-          "output": 50.16,
+          "cachedInput": 3.35,
+          "input": 16.73,
+          "output": 50.19,
           "kind": "usd",
           "sourceKey": "dashscope/qwen3.7-max"
         },
         {
           "name": "Qwen 4 Max",
           "cachedInput": 0.5,
-          "input": 10.03,
-          "output": 30.1,
+          "input": 10.04,
+          "output": 30.11,
           "kind": "usd",
           "sourceKey": "dashscope/qwen4-max"
         },
@@ -460,7 +412,7 @@
           "name": "Qwen 3.8 Omni Flash",
           "cachedInput": 0.11,
           "input": 1,
-          "output": 3.14,
+          "output": 3.15,
           "kind": "usd",
           "sourceKey": "dashscope/qwen3.8-omni-flash"
         }
@@ -483,16 +435,16 @@
         {
           "name": "MiniMax M3 · >512k 输入",
           "cachedInput": 0.8,
-          "input": 4.01,
-          "output": 16.05,
+          "input": 4.02,
+          "output": 16.06,
           "kind": "usd",
           "sourceKey": "minimax/MiniMax-M3"
         },
         {
           "name": "MiniMax M2.7",
           "cachedInput": null,
-          "input": 4.01,
-          "output": 16.05,
+          "input": 4.02,
+          "output": 16.06,
           "kind": "usd",
           "sourceKey": "sambanova/MiniMax-M2.7"
         },
@@ -516,7 +468,7 @@
           "name": "MiniMax M2.1 Lightning",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 16.05,
+          "output": 16.06,
           "kind": "usd",
           "sourceKey": "minimax/MiniMax-M2.1-lightning"
         },
@@ -524,7 +476,7 @@
           "name": "MiniMax M2.5 Lightning",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 16.05,
+          "output": 16.06,
           "kind": "usd",
           "sourceKey": "minimax/MiniMax-M2.5-lightning"
         },
@@ -540,7 +492,7 @@
           "name": "MiniMax M3.1 Flash",
           "cachedInput": 0.1,
           "input": 1,
-          "output": 4.01,
+          "output": 4.02,
           "kind": "usd",
           "sourceKey": "minimax/MiniMax-M3.1-Flash"
         }
@@ -554,17 +506,17 @@
       "models": [
         {
           "name": "Grok 4.6 · ≤200k 输入",
-          "cachedInput": 3.34,
+          "cachedInput": 3.35,
           "input": 13.38,
-          "output": 40.13,
+          "output": 40.15,
           "kind": "usd",
           "sourceKey": "xai/grok-4.6"
         },
         {
           "name": "Grok 4.6 · >200k 输入",
           "cachedInput": 6.69,
-          "input": 26.75,
-          "output": 80.26,
+          "input": 26.77,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "xai/grok-4.6"
         },
@@ -572,39 +524,39 @@
           "name": "Grok 4.5 · ≤200k 输入",
           "cachedInput": 2.01,
           "input": 13.38,
-          "output": 40.13,
+          "output": 40.15,
           "kind": "usd",
           "sourceKey": "xai/grok-4.5"
         },
         {
           "name": "Grok 4.5 · >200k 输入",
-          "cachedInput": 4.01,
-          "input": 26.75,
-          "output": 80.26,
+          "cachedInput": 4.02,
+          "input": 26.77,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "xai/grok-4.5"
         },
         {
           "name": "Grok 4.3 · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.3"
         },
         {
           "name": "Grok 4.3 · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.3"
         },
         {
           "name": "Grok 4.1 Fast",
           "cachedInput": null,
-          "input": 33.44,
-          "output": 167.21,
+          "input": 33.46,
+          "output": 167.3,
           "kind": "usd",
           "sourceKey": "oci/xai.grok-4.1-fast"
         },
@@ -612,71 +564,71 @@
           "name": "Grok 3 Mini",
           "cachedInput": null,
           "input": 2.01,
-          "output": 3.34,
+          "output": 3.35,
           "kind": "usd",
           "sourceKey": "oci/xai.grok-3-mini"
         },
         {
           "name": "Grok 4.20 Multi Agent Beta 0309 · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent-beta-0309"
         },
         {
           "name": "Grok 4.20 Multi Agent Beta 0309 · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent-beta-0309"
         },
         {
           "name": "Grok 4.20 Beta 0309 Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-0309-reasoning"
         },
         {
           "name": "Grok 4.20 Beta 0309 Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-0309-reasoning"
         },
         {
           "name": "Grok 4.20.0309 Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309-reasoning"
         },
         {
           "name": "Grok 4.20.0309 Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309-reasoning"
         },
         {
           "name": "Grok 4.20 Beta 0309 Non Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-0309-non-reasoning"
         },
         {
           "name": "Grok 4.20 Beta 0309 Non Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-0309-non-reasoning"
         },
@@ -684,415 +636,415 @@
           "name": "Grok Build · ≤200k 输入",
           "cachedInput": 2.01,
           "input": 13.38,
-          "output": 40.13,
+          "output": 40.15,
           "kind": "usd",
           "sourceKey": "xai/grok-build-latest"
         },
         {
           "name": "Grok Build · >200k 输入",
-          "cachedInput": 4.01,
-          "input": 26.75,
-          "output": 80.26,
+          "cachedInput": 4.02,
+          "input": 26.77,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "xai/grok-build-latest"
         },
         {
           "name": "Grok 4.7 · ≤200k 输入",
-          "cachedInput": 3.34,
+          "cachedInput": 3.35,
           "input": 13.38,
-          "output": 40.13,
+          "output": 40.15,
           "kind": "usd",
           "sourceKey": "xai/grok-4.7"
         },
         {
           "name": "Grok 4.7 · >200k 输入",
           "cachedInput": 6.69,
-          "input": 26.75,
-          "output": 80.26,
+          "input": 26.77,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "xai/grok-4.7"
         },
         {
           "name": "Grok 4.20.0309 Non Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309-non-reasoning"
         },
         {
           "name": "Grok 4.20.0309 Non Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309-non-reasoning"
         },
         {
           "name": "Grok 4.20 Multi Agent 0309 · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent-0309"
         },
         {
           "name": "Grok 4.20 Multi Agent 0309 · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent-0309"
         },
         {
           "name": "Grok 4.20 · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20"
         },
         {
           "name": "Grok 4.20 · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20"
         },
         {
           "name": "Grok 4.20 Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-reasoning"
         },
         {
           "name": "Grok 4.20 Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-reasoning"
         },
         {
           "name": "Grok 4.20 Non Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-non-reasoning"
         },
         {
           "name": "Grok 4.20 Non Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-non-reasoning"
         },
         {
           "name": "Grok 4.20 Multi Agent · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent"
         },
         {
           "name": "Grok 4.20 Multi Agent · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent"
         },
         {
           "name": "Grok 4.20.0309 · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309"
         },
         {
           "name": "Grok 4.20.0309 · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309"
         },
         {
           "name": "Grok 4.20 Beta · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta"
         },
         {
           "name": "Grok 4.20 Beta · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta"
         },
         {
           "name": "Grok 4.20 Beta 0309 · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-0309"
         },
         {
           "name": "Grok 4.20 Beta 0309 · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-0309"
         },
         {
           "name": "Grok 4.20 Beta Latest Non Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-latest-non-reasoning"
         },
         {
           "name": "Grok 4.20 Beta Latest Non Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-latest-non-reasoning"
         },
         {
           "name": "Grok 4.20 Beta Latest Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-latest-reasoning"
         },
         {
           "name": "Grok 4.20 Beta Latest Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-latest-reasoning"
         },
         {
           "name": "Grok 4.20 Beta Non Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-non-reasoning"
         },
         {
           "name": "Grok 4.20 Beta Non Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-non-reasoning"
         },
         {
           "name": "Grok 4.20 Beta Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-reasoning"
         },
         {
           "name": "Grok 4.20 Beta Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-beta-reasoning"
         },
         {
           "name": "Grok 4.20 Experimental Beta 0304 · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-0304"
         },
         {
           "name": "Grok 4.20 Experimental Beta 0304 · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-0304"
         },
         {
           "name": "Grok 4.20 Experimental Beta 0304 Non Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-0304-non-reasoning"
         },
         {
           "name": "Grok 4.20 Experimental Beta 0304 Non Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-0304-non-reasoning"
         },
         {
           "name": "Grok 4.20 Experimental Beta 0304 Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-0304-reasoning"
         },
         {
           "name": "Grok 4.20 Experimental Beta 0304 Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-0304-reasoning"
         },
         {
           "name": "Grok 4.20 Experimental Beta · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-latest"
         },
         {
           "name": "Grok 4.20 Experimental Beta · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-latest"
         },
         {
           "name": "Grok 4.20 Experimental Beta Non Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-non-reasoning-latest"
         },
         {
           "name": "Grok 4.20 Experimental Beta Non Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-non-reasoning-latest"
         },
         {
           "name": "Grok 4.20 Experimental Beta Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-reasoning-latest"
         },
         {
           "name": "Grok 4.20 Experimental Beta Reasoning · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-experimental-beta-reasoning-latest"
         },
         {
           "name": "Grok 4.20 Multi Agent Beta · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent-beta-latest"
         },
         {
           "name": "Grok 4.20 Multi Agent Beta · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent-beta-latest"
         },
         {
           "name": "Grok 4.20 Multi Agent Experimental Beta 0304 · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent-experimental-beta-0304"
         },
         {
           "name": "Grok 4.20 Multi Agent Experimental Beta 0304 · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent-experimental-beta-0304"
         },
         {
           "name": "Grok 4.20 Multi Agent Experimental Beta · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent-experimental-beta-latest"
         },
         {
           "name": "Grok 4.20 Multi Agent Experimental Beta · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-multi-agent-experimental-beta-latest"
         },
         {
           "name": "Grok 4.20 Non Reasoning Gv2 · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-non-reasoning-gv2"
         },
         {
           "name": "Grok 4.20 Non Reasoning Gv2 · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-non-reasoning-gv2"
         },
         {
           "name": "Grok 4.20 Reasoning Gv2 · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 8.36,
-          "output": 16.72,
+          "input": 8.37,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-reasoning-gv2"
         },
         {
           "name": "Grok 4.20 Reasoning Gv2 · >200k 输入",
           "cachedInput": 2.68,
-          "input": 16.72,
-          "output": 33.44,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-reasoning-gv2"
         }
@@ -1107,32 +1059,32 @@
         {
           "name": "GPT-6 Astra · ≤272k 输入",
           "cachedInput": 6.69,
-          "input": 66.88,
-          "output": 334.41,
+          "input": 66.92,
+          "output": 334.6,
           "kind": "usd",
           "sourceKey": "gpt-6-astra"
         },
         {
           "name": "GPT-6 Astra · >272k 输入",
           "cachedInput": 13.38,
-          "input": 133.76,
-          "output": 501.62,
+          "input": 133.84,
+          "output": 501.9,
           "kind": "usd",
           "sourceKey": "gpt-6-astra"
         },
         {
           "name": "GPT-5.6 Sol · ≤272k 输入",
-          "cachedInput": 3.34,
-          "input": 33.44,
-          "output": 200.65,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 200.76,
           "kind": "usd",
           "sourceKey": "gpt-5.6-sol"
         },
         {
           "name": "GPT-5.6 Sol · >272k 输入",
           "cachedInput": 6.69,
-          "input": 66.88,
-          "output": 300.97,
+          "input": 66.92,
+          "output": 301.14,
           "kind": "usd",
           "sourceKey": "gpt-5.6-sol"
         },
@@ -1148,23 +1100,23 @@
           "name": "GPT-5.6 Luna · >272k 输入",
           "cachedInput": 0.27,
           "input": 2.68,
-          "output": 12.04,
+          "output": 12.05,
           "kind": "usd",
           "sourceKey": "gpt-5.6-luna"
         },
         {
           "name": "GPT-5.5 · ≤272k 输入",
-          "cachedInput": 3.34,
-          "input": 33.44,
-          "output": 200.65,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 200.76,
           "kind": "usd",
           "sourceKey": "gpt-5.5"
         },
         {
           "name": "GPT-5.5 · >272k 输入",
           "cachedInput": 6.69,
-          "input": 66.88,
-          "output": 300.97,
+          "input": 66.92,
+          "output": 301.14,
           "kind": "usd",
           "sourceKey": "gpt-5.5"
         },
@@ -1172,15 +1124,15 @@
           "name": "GPT-5.4 Mini",
           "cachedInput": 0.5,
           "input": 5.02,
-          "output": 30.1,
+          "output": 30.11,
           "kind": "usd",
           "sourceKey": "gpt-5.4-mini"
         },
         {
           "name": "o3",
-          "cachedInput": 3.34,
+          "cachedInput": 3.35,
           "input": 13.38,
-          "output": 53.51,
+          "output": 53.54,
           "kind": "usd",
           "sourceKey": "o3"
         },
@@ -1188,15 +1140,15 @@
           "name": "o4-mini",
           "cachedInput": 1.84,
           "input": 7.36,
-          "output": 29.43,
+          "output": 29.44,
           "kind": "usd",
           "sourceKey": "o4-mini"
         },
         {
           "name": "GPT-4o",
-          "cachedInput": 8.36,
-          "input": 16.72,
-          "output": 66.88,
+          "cachedInput": 8.37,
+          "input": 16.73,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-4o"
         },
@@ -1204,15 +1156,15 @@
           "name": "GPT-4o Mini",
           "cachedInput": 0.5,
           "input": 1,
-          "output": 4.01,
+          "output": 4.02,
           "kind": "usd",
           "sourceKey": "gpt-4o-mini"
         },
         {
           "name": "GPT-4.1",
-          "cachedInput": 3.34,
+          "cachedInput": 3.35,
           "input": 13.38,
-          "output": 53.51,
+          "output": 53.54,
           "kind": "usd",
           "sourceKey": "gpt-4.1"
         },
@@ -1220,31 +1172,31 @@
           "name": "GPT-4.1 Mini",
           "cachedInput": 0.67,
           "input": 2.68,
-          "output": 10.7,
+          "output": 10.71,
           "kind": "usd",
           "sourceKey": "gpt-4.1-mini"
         },
         {
           "name": "GPT-5.1",
           "cachedInput": 0.84,
-          "input": 8.36,
-          "output": 66.88,
+          "input": 8.37,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-5.1"
         },
         {
           "name": "GPT-5.2",
           "cachedInput": 1.17,
-          "input": 11.7,
-          "output": 93.64,
+          "input": 11.71,
+          "output": 93.69,
           "kind": "usd",
           "sourceKey": "gpt-5.2"
         },
         {
           "name": "GPT-5.2 Pro",
           "cachedInput": null,
-          "input": 140.45,
-          "output": 1123.62,
+          "input": 140.53,
+          "output": 1124.26,
           "kind": "usd",
           "sourceKey": "gpt-5.2-pro"
         },
@@ -1252,15 +1204,15 @@
           "name": "GPT-6 Sol · ≤272k 输入",
           "cachedInput": 1.34,
           "input": 13.38,
-          "output": 66.88,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-6-sol"
         },
         {
           "name": "GPT-6 Sol · >272k 输入",
           "cachedInput": 2.68,
-          "input": 26.75,
-          "output": 100.32,
+          "input": 26.77,
+          "output": 100.38,
           "kind": "usd",
           "sourceKey": "gpt-6-sol"
         },
@@ -1268,7 +1220,7 @@
           "name": "GPT-6 Luna · ≤272k 输入",
           "cachedInput": 0.07,
           "input": 0.67,
-          "output": 3.34,
+          "output": 3.35,
           "kind": "usd",
           "sourceKey": "gpt-6-luna"
         },
@@ -1282,17 +1234,17 @@
         },
         {
           "name": "GPT-5.6 · ≤272k 输入",
-          "cachedInput": 3.34,
-          "input": 33.44,
-          "output": 200.65,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 200.76,
           "kind": "usd",
           "sourceKey": "gpt-5.6"
         },
         {
           "name": "GPT-5.6 · >272k 输入",
           "cachedInput": 6.69,
-          "input": 66.88,
-          "output": 300.97,
+          "input": 66.92,
+          "output": 301.14,
           "kind": "usd",
           "sourceKey": "gpt-5.6"
         },
@@ -1300,111 +1252,111 @@
           "name": "GPT-5.6 Terra · ≤272k 输入",
           "cachedInput": 1.34,
           "input": 13.38,
-          "output": 80.26,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "gpt-5.6-terra"
         },
         {
           "name": "GPT-5.6 Terra · >272k 输入",
           "cachedInput": 2.68,
-          "input": 26.75,
-          "output": 120.39,
+          "input": 26.77,
+          "output": 120.46,
           "kind": "usd",
           "sourceKey": "gpt-5.6-terra"
         },
         {
           "name": "GPT-5.6 Cyber · ≤272k 输入",
-          "cachedInput": 8.36,
-          "input": 83.6,
-          "output": 501.62,
+          "cachedInput": 8.37,
+          "input": 83.65,
+          "output": 501.9,
           "kind": "usd",
           "sourceKey": "gpt-5.6-cyber"
         },
         {
           "name": "GPT-5.6 Cyber · >272k 输入",
-          "cachedInput": 16.72,
-          "input": 167.21,
-          "output": 752.43,
+          "cachedInput": 16.73,
+          "input": 167.3,
+          "output": 752.85,
           "kind": "usd",
           "sourceKey": "gpt-5.6-cyber"
         },
         {
           "name": "GPT Daybreak Red · ≤272k 输入",
-          "cachedInput": 8.36,
-          "input": 83.6,
-          "output": 501.62,
+          "cachedInput": 8.37,
+          "input": 83.65,
+          "output": 501.9,
           "kind": "usd",
           "sourceKey": "gpt-daybreak-red-latest"
         },
         {
           "name": "GPT Daybreak Red · >272k 输入",
-          "cachedInput": 16.72,
-          "input": 167.21,
-          "output": 752.43,
+          "cachedInput": 16.73,
+          "input": 167.3,
+          "output": 752.85,
           "kind": "usd",
           "sourceKey": "gpt-daybreak-red-latest"
         },
         {
           "name": "GPT Daybreak Blue · ≤272k 输入",
-          "cachedInput": 3.34,
-          "input": 33.44,
-          "output": 200.65,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 200.76,
           "kind": "usd",
           "sourceKey": "gpt-daybreak-blue-latest"
         },
         {
           "name": "GPT Daybreak Blue · >272k 输入",
           "cachedInput": 6.69,
-          "input": 66.88,
-          "output": 300.97,
+          "input": 66.92,
+          "output": 301.14,
           "kind": "usd",
           "sourceKey": "gpt-daybreak-blue-latest"
         },
         {
           "name": "GPT-5.5 Pro · ≤272k 输入",
           "cachedInput": null,
-          "input": 200.65,
-          "output": 1203.88,
+          "input": 200.76,
+          "output": 1204.57,
           "kind": "usd",
           "sourceKey": "gpt-5.5-pro"
         },
         {
           "name": "GPT-5.5 Pro · >272k 输入",
           "cachedInput": null,
-          "input": 401.29,
-          "output": 1805.82,
+          "input": 401.52,
+          "output": 1806.85,
           "kind": "usd",
           "sourceKey": "gpt-5.5-pro"
         },
         {
           "name": "GPT-5.4 · ≤272k 输入",
           "cachedInput": 1.67,
-          "input": 16.72,
-          "output": 100.32,
+          "input": 16.73,
+          "output": 100.38,
           "kind": "usd",
           "sourceKey": "gpt-5.4"
         },
         {
           "name": "GPT-5.4 · >272k 输入",
-          "cachedInput": 3.34,
-          "input": 33.44,
-          "output": 150.49,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 150.57,
           "kind": "usd",
           "sourceKey": "gpt-5.4"
         },
         {
           "name": "GPT-5.4 Pro · ≤272k 输入",
           "cachedInput": null,
-          "input": 200.65,
-          "output": 1203.88,
+          "input": 200.76,
+          "output": 1204.57,
           "kind": "usd",
           "sourceKey": "gpt-5.4-pro"
         },
         {
           "name": "GPT-5.4 Pro · >272k 输入",
           "cachedInput": null,
-          "input": 401.29,
-          "output": 1805.82,
+          "input": 401.52,
+          "output": 1806.85,
           "kind": "usd",
           "sourceKey": "gpt-5.4-pro"
         },
@@ -1412,31 +1364,31 @@
           "name": "GPT-5.4 Nano",
           "cachedInput": 0.13,
           "input": 1.34,
-          "output": 8.36,
+          "output": 8.37,
           "kind": "usd",
           "sourceKey": "gpt-5.4-nano"
         },
         {
           "name": "GPT-5.3 Codex",
           "cachedInput": 1.17,
-          "input": 11.7,
-          "output": 93.64,
+          "input": 11.71,
+          "output": 93.69,
           "kind": "usd",
           "sourceKey": "gpt-5.3-codex"
         },
         {
           "name": "GPT-5.5 Cyber",
-          "cachedInput": 8.36,
-          "input": 83.6,
-          "output": 501.62,
+          "cachedInput": 8.37,
+          "input": 83.65,
+          "output": 501.9,
           "kind": "usd",
           "sourceKey": "gpt-5.5-cyber"
         },
         {
           "name": "GPT Rosalind Research",
-          "cachedInput": 3.34,
-          "input": 33.44,
-          "output": 167.21,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 167.3,
           "kind": "usd",
           "sourceKey": "gpt-rosalind-research"
         },
@@ -1444,23 +1396,23 @@
           "name": "GPT-6.1 Sol · ≤272k 输入",
           "cachedInput": 0.67,
           "input": 13.38,
-          "output": 66.88,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-6.1-sol"
         },
         {
           "name": "GPT-6.1 Sol · >272k 输入",
           "cachedInput": 1.34,
-          "input": 26.75,
-          "output": 100.32,
+          "input": 26.77,
+          "output": 100.38,
           "kind": "usd",
           "sourceKey": "gpt-6.1-sol"
         },
         {
           "name": "GPT Rosalind Discovery",
-          "cachedInput": 3.34,
-          "input": 33.44,
-          "output": 167.21,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 167.3,
           "kind": "usd",
           "sourceKey": "gpt-rosalind-discovery"
         },
@@ -1468,7 +1420,7 @@
           "name": "GPT-6.1 Terra · ≤272k 输入",
           "cachedInput": 0.33,
           "input": 6.69,
-          "output": 33.44,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "gpt-6.1-terra"
         },
@@ -1476,71 +1428,87 @@
           "name": "GPT-6.1 Terra · >272k 输入",
           "cachedInput": 0.67,
           "input": 13.38,
-          "output": 50.16,
+          "output": 50.19,
           "kind": "usd",
           "sourceKey": "gpt-6.1-terra"
         },
         {
           "name": "GPT-6 Rosalind · ≤272k 输入",
           "cachedInput": 6.69,
-          "input": 66.88,
-          "output": 334.41,
+          "input": 66.92,
+          "output": 334.6,
           "kind": "usd",
           "sourceKey": "gpt-6-rosalind"
         },
         {
           "name": "GPT-6 Rosalind · >272k 输入",
           "cachedInput": 13.38,
-          "input": 133.76,
-          "output": 501.62,
+          "input": 133.84,
+          "output": 501.9,
           "kind": "usd",
           "sourceKey": "gpt-6-rosalind"
         },
         {
           "name": "GPT-6 Cyber · ≤272k 输入",
           "cachedInput": 13.38,
-          "input": 133.76,
-          "output": 668.82,
+          "input": 133.84,
+          "output": 669.2,
           "kind": "usd",
           "sourceKey": "gpt-6-cyber"
         },
         {
           "name": "GPT-6 Cyber · >272k 输入",
-          "cachedInput": 26.75,
-          "input": 267.53,
-          "output": 1003.24,
+          "cachedInput": 26.77,
+          "input": 267.68,
+          "output": 1003.81,
           "kind": "usd",
           "sourceKey": "gpt-6-cyber"
         },
         {
           "name": "GPT-6 Astra Law · ≤272k 输入",
           "cachedInput": 6.69,
-          "input": 66.88,
-          "output": 334.41,
+          "input": 66.92,
+          "output": 334.6,
           "kind": "usd",
           "sourceKey": "gpt-6-astra-law"
         },
         {
           "name": "GPT-6 Astra Law · >272k 输入",
           "cachedInput": 13.38,
-          "input": 133.76,
-          "output": 501.62,
+          "input": 133.84,
+          "output": 501.9,
           "kind": "usd",
           "sourceKey": "gpt-6-astra-law"
         },
         {
+          "name": "GPT-6.3 Astra · ≤272k 输入",
+          "cachedInput": 2.68,
+          "input": 53.54,
+          "output": 267.68,
+          "kind": "usd",
+          "sourceKey": "gpt-6.3-astra"
+        },
+        {
+          "name": "GPT-6.3 Astra · >272k 输入",
+          "cachedInput": 5.35,
+          "input": 107.07,
+          "output": 401.52,
+          "kind": "usd",
+          "sourceKey": "gpt-6.3-astra"
+        },
+        {
           "name": "GPT-6.2 Astra · ≤272k 输入",
           "cachedInput": 2.68,
-          "input": 53.51,
-          "output": 267.53,
+          "input": 53.54,
+          "output": 267.68,
           "kind": "usd",
           "sourceKey": "gpt-6.2-astra"
         },
         {
           "name": "GPT-6.2 Astra · >272k 输入",
           "cachedInput": 5.35,
-          "input": 107.01,
-          "output": 401.29,
+          "input": 107.07,
+          "output": 401.52,
           "kind": "usd",
           "sourceKey": "gpt-6.2-astra"
         },
@@ -1548,47 +1516,47 @@
           "name": "GPT-6.2 Sol · ≤272k 输入",
           "cachedInput": 0.67,
           "input": 13.38,
-          "output": 66.88,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-6.2-sol"
         },
         {
           "name": "GPT-6.2 Sol · >272k 输入",
           "cachedInput": 1.34,
-          "input": 26.75,
-          "output": 100.32,
+          "input": 26.77,
+          "output": 100.38,
           "kind": "usd",
           "sourceKey": "gpt-6.2-sol"
         },
         {
           "name": "GPT-6.2 Astra Law · ≤272k 输入",
           "cachedInput": 2.68,
-          "input": 53.51,
-          "output": 267.53,
+          "input": 53.54,
+          "output": 267.68,
           "kind": "usd",
           "sourceKey": "gpt-6.2-astra-law"
         },
         {
           "name": "GPT-6.2 Astra Law · >272k 输入",
           "cachedInput": 5.35,
-          "input": 107.01,
-          "output": 401.29,
+          "input": 107.07,
+          "output": 401.52,
           "kind": "usd",
           "sourceKey": "gpt-6.2-astra-law"
         },
         {
           "name": "GPT-6.2 Astra Healthcare · ≤272k 输入",
           "cachedInput": 2.68,
-          "input": 53.51,
-          "output": 267.53,
+          "input": 53.54,
+          "output": 267.68,
           "kind": "usd",
           "sourceKey": "gpt-6.2-astra-healthcare"
         },
         {
           "name": "GPT-6.2 Astra Healthcare · >272k 输入",
           "cachedInput": 5.35,
-          "input": 107.01,
-          "output": 401.29,
+          "input": 107.07,
+          "output": 401.52,
           "kind": "usd",
           "sourceKey": "gpt-6.2-astra-healthcare"
         },
@@ -1596,31 +1564,31 @@
           "name": "GPT-6.2 Sol Healthcare · ≤272k 输入",
           "cachedInput": 0.67,
           "input": 13.38,
-          "output": 66.88,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-6.2-sol-healthcare"
         },
         {
           "name": "GPT-6.2 Sol Healthcare · >272k 输入",
           "cachedInput": 1.34,
-          "input": 26.75,
-          "output": 100.32,
+          "input": 26.77,
+          "output": 100.38,
           "kind": "usd",
           "sourceKey": "gpt-6.2-sol-healthcare"
         },
         {
           "name": "GPT-6 Astra Healthcare · ≤272k 输入",
           "cachedInput": 6.69,
-          "input": 66.88,
-          "output": 334.41,
+          "input": 66.92,
+          "output": 334.6,
           "kind": "usd",
           "sourceKey": "gpt-6-astra-healthcare"
         },
         {
           "name": "GPT-6 Astra Healthcare · >272k 输入",
           "cachedInput": 13.38,
-          "input": 133.76,
-          "output": 501.62,
+          "input": 133.84,
+          "output": 501.9,
           "kind": "usd",
           "sourceKey": "gpt-6-astra-healthcare"
         },
@@ -1628,15 +1596,15 @@
           "name": "GPT-6.1 Sol Healthcare · ≤272k 输入",
           "cachedInput": 0.67,
           "input": 13.38,
-          "output": 66.88,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-6.1-sol-healthcare"
         },
         {
           "name": "GPT-6.1 Sol Healthcare · >272k 输入",
           "cachedInput": 1.34,
-          "input": 26.75,
-          "output": 100.32,
+          "input": 26.77,
+          "output": 100.38,
           "kind": "usd",
           "sourceKey": "gpt-6.1-sol-healthcare"
         }
@@ -1651,24 +1619,24 @@
         {
           "name": "Claude Mythos 5",
           "cachedInput": 6.69,
-          "input": 66.88,
-          "output": 334.41,
+          "input": 66.92,
+          "output": 334.6,
           "kind": "usd",
           "sourceKey": "claude-mythos-5"
         },
         {
           "name": "Claude Fable 5.1",
           "cachedInput": 1.67,
-          "input": 66.88,
-          "output": 334.41,
+          "input": 66.92,
+          "output": 334.6,
           "kind": "usd",
           "sourceKey": "claude-fable-5-1"
         },
         {
           "name": "Claude Opus 5",
           "cachedInput": 1.34,
-          "input": 26.75,
-          "output": 133.76,
+          "input": 26.77,
+          "output": 133.84,
           "kind": "usd",
           "sourceKey": "claude-opus-5-5"
         },
@@ -1676,15 +1644,15 @@
           "name": "Claude Sonnet 5",
           "cachedInput": 1.34,
           "input": 13.38,
-          "output": 66.88,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "claude-sonnet-5"
         },
         {
           "name": "Claude 3.7 Sonnet",
           "cachedInput": 2.41,
-          "input": 24.08,
-          "output": 120.39,
+          "input": 24.09,
+          "output": 120.46,
           "kind": "usd",
           "sourceKey": "anthropic.claude-3-7-sonnet-20240620-v1:0"
         },
@@ -1692,7 +1660,7 @@
           "name": "Claude Haiku 4.5",
           "cachedInput": 0.67,
           "input": 6.69,
-          "output": 33.44,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "claude-haiku-4-5-20251001"
         },
@@ -1700,87 +1668,87 @@
           "name": "Claude Sonnet 5.5",
           "cachedInput": 0.67,
           "input": 13.38,
-          "output": 66.88,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "claude-sonnet-5-5"
         },
         {
           "name": "Claude Sonnet 4.6",
           "cachedInput": 2.01,
-          "input": 20.06,
-          "output": 100.32,
+          "input": 20.08,
+          "output": 100.38,
           "kind": "usd",
           "sourceKey": "claude-sonnet-4-6"
         },
         {
           "name": "Claude Opus 4.5",
-          "cachedInput": 3.34,
-          "input": 33.44,
-          "output": 167.21,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 167.3,
           "kind": "usd",
           "sourceKey": "claude-opus-4-5"
         },
         {
           "name": "Claude Opus 4.6",
-          "cachedInput": 3.34,
-          "input": 33.44,
-          "output": 167.21,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 167.3,
           "kind": "usd",
           "sourceKey": "claude-opus-4-6"
         },
         {
           "name": "Claude Opus 4.7",
-          "cachedInput": 3.34,
-          "input": 33.44,
-          "output": 167.21,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 167.3,
           "kind": "usd",
           "sourceKey": "claude-opus-4-7"
         },
         {
           "name": "Claude Fable 5",
           "cachedInput": 6.69,
-          "input": 66.88,
-          "output": 334.41,
+          "input": 66.92,
+          "output": 334.6,
           "kind": "usd",
           "sourceKey": "claude-fable-5"
         },
         {
           "name": "Claude Opus 5.5",
           "cachedInput": 1.34,
-          "input": 26.75,
-          "output": 133.76,
+          "input": 26.77,
+          "output": 133.84,
           "kind": "usd",
           "sourceKey": "claude-opus-5-5"
         },
         {
           "name": "Claude Opus 4.8",
-          "cachedInput": 3.34,
-          "input": 33.44,
-          "output": 167.21,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 167.3,
           "kind": "usd",
           "sourceKey": "claude-opus-4-8"
         },
         {
           "name": "Claude Mythos 5.1",
           "cachedInput": 1.67,
-          "input": 66.88,
-          "output": 334.41,
+          "input": 66.92,
+          "output": 334.6,
           "kind": "usd",
           "sourceKey": "claude-mythos-5-1"
         },
         {
           "name": "Claude Mythos 5.2",
           "cachedInput": 1.34,
-          "input": 53.51,
-          "output": 267.53,
+          "input": 53.54,
+          "output": 267.68,
           "kind": "usd",
           "sourceKey": "claude-mythos-5-2"
         },
         {
           "name": "Claude Mythos",
           "cachedInput": 6.69,
-          "input": 66.88,
-          "output": 334.41,
+          "input": 66.92,
+          "output": 334.6,
           "kind": "usd",
           "sourceKey": "claude-mythos-preview"
         },
@@ -1788,23 +1756,23 @@
           "name": "Claude Haiku 5.5 · ≤100k 输入",
           "cachedInput": 0.07,
           "input": 0.67,
-          "output": 3.34,
+          "output": 3.35,
           "kind": "usd",
           "sourceKey": "claude-haiku-5-5"
         },
         {
           "name": "Claude Haiku 5.5 · >100k 输入",
           "cachedInput": 0.33,
-          "input": 3.34,
-          "output": 16.72,
+          "input": 3.35,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "claude-haiku-5-5"
         },
         {
           "name": "Claude Fable 5.2",
           "cachedInput": 1.34,
-          "input": 53.51,
-          "output": 267.53,
+          "input": 53.54,
+          "output": 267.68,
           "kind": "usd",
           "sourceKey": "claude-fable-5-2"
         }
@@ -1820,7 +1788,7 @@
           "name": "Gemini 3.8 Flash",
           "cachedInput": 0.5,
           "input": 5.02,
-          "output": 25.08,
+          "output": 25.1,
           "kind": "usd",
           "sourceKey": "gemini-3.8-flash"
         },
@@ -1828,15 +1796,15 @@
           "name": "Gemini 3.1 Pro · ≤200k 输入",
           "cachedInput": 1.34,
           "input": 13.38,
-          "output": 80.26,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "gemini-3.1-pro-preview"
         },
         {
           "name": "Gemini 3.1 Pro · >200k 输入",
           "cachedInput": 2.68,
-          "input": 26.75,
-          "output": 120.39,
+          "input": 26.77,
+          "output": 120.46,
           "kind": "usd",
           "sourceKey": "gemini-3.1-pro-preview"
         },
@@ -1844,23 +1812,23 @@
           "name": "Gemini 3.1 Flash-Lite",
           "cachedInput": 0.17,
           "input": 1.67,
-          "output": 10.03,
+          "output": 10.04,
           "kind": "usd",
           "sourceKey": "gemini-3.1-flash-lite-image"
         },
         {
           "name": "Gemini 2.5 Pro · ≤200k 输入",
           "cachedInput": 0.84,
-          "input": 8.36,
-          "output": 66.88,
+          "input": 8.37,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gemini-2.5-pro"
         },
         {
           "name": "Gemini 2.5 Pro · >200k 输入",
           "cachedInput": 1.67,
-          "input": 16.72,
-          "output": 100.32,
+          "input": 16.73,
+          "output": 100.38,
           "kind": "usd",
           "sourceKey": "gemini-2.5-pro"
         },
@@ -1868,7 +1836,7 @@
           "name": "Gemini 2.5 Flash",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 16.72,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "gemini-2.5-flash"
         },
@@ -1876,39 +1844,39 @@
           "name": "Gemini 3.5 Flash-Lite",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 16.72,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "gemini-3.5-flash-lite"
         },
         {
           "name": "Gemini 2.5 Computer Use Preview 10.2025 · ≤200k 输入",
           "cachedInput": null,
-          "input": 8.36,
-          "output": 66.88,
+          "input": 8.37,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gemini-2.5-computer-use-preview-10-2025"
         },
         {
           "name": "Gemini 2.5 Computer Use Preview 10.2025 · >200k 输入",
           "cachedInput": null,
-          "input": 16.72,
-          "output": 100.32,
+          "input": 16.73,
+          "output": 100.38,
           "kind": "usd",
           "sourceKey": "gemini-2.5-computer-use-preview-10-2025"
         },
         {
           "name": "Gemini 3 Flash",
           "cachedInput": 0.33,
-          "input": 3.34,
-          "output": 20.06,
+          "input": 3.35,
+          "output": 20.08,
           "kind": "usd",
           "sourceKey": "gemini-3-flash-preview"
         },
         {
           "name": "Gemini 3.5 Flash",
           "cachedInput": 1,
-          "input": 10.03,
-          "output": 60.19,
+          "input": 10.04,
+          "output": 60.23,
           "kind": "usd",
           "sourceKey": "gemini-3.5-flash"
         },
@@ -1916,7 +1884,7 @@
           "name": "Gemini 3.6 Flash",
           "cachedInput": 0.5,
           "input": 5.02,
-          "output": 25.08,
+          "output": 25.1,
           "kind": "usd",
           "sourceKey": "gemini-3.6-flash"
         },
@@ -1924,15 +1892,15 @@
           "name": "Gemini 3.7 Flash",
           "cachedInput": 0.5,
           "input": 5.02,
-          "output": 25.08,
+          "output": 25.1,
           "kind": "usd",
           "sourceKey": "gemini-3.7-flash"
         },
         {
           "name": "Gemini 3.8 Flash Cyber",
           "cachedInput": 1,
-          "input": 10.03,
-          "output": 50.16,
+          "input": 10.04,
+          "output": 50.19,
           "kind": "usd",
           "sourceKey": "gemini-3.8-flash-cyber"
         },
@@ -1940,7 +1908,7 @@
           "name": "Gemini 3.8 Live",
           "cachedInput": null,
           "input": 5.02,
-          "output": 30.1,
+          "output": 30.11,
           "kind": "usd",
           "sourceKey": "gemini-3.8-live"
         },
@@ -1948,7 +1916,7 @@
           "name": "Gemini 3.8 Live Extended Thinking",
           "cachedInput": null,
           "input": 5.02,
-          "output": 30.1,
+          "output": 30.11,
           "kind": "usd",
           "sourceKey": "gemini-3.8-live-extended-thinking"
         },
@@ -1956,7 +1924,7 @@
           "name": "Gemini Flash",
           "cachedInput": 0.5,
           "input": 5.02,
-          "output": 25.08,
+          "output": 25.1,
           "kind": "usd",
           "sourceKey": "gemini-flash-latest"
         },
@@ -1964,7 +1932,7 @@
           "name": "Gemini Flash-Lite",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 16.72,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "gemini-flash-lite-latest"
         },
@@ -1972,15 +1940,15 @@
           "name": "Gemini Pro · ≤200k 输入",
           "cachedInput": 1.34,
           "input": 13.38,
-          "output": 80.26,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "gemini-pro-latest"
         },
         {
           "name": "Gemini Pro · >200k 输入",
           "cachedInput": 2.68,
-          "input": 26.75,
-          "output": 120.39,
+          "input": 26.77,
+          "output": 120.46,
           "kind": "usd",
           "sourceKey": "gemini-pro-latest"
         },
@@ -1988,23 +1956,23 @@
           "name": "Gemini Exp 1206",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 16.72,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "gemini-exp-1206"
         },
         {
           "name": "Gemini Nano Banana 2.1",
           "cachedInput": 1,
-          "input": 10.03,
-          "output": 50.16,
+          "input": 10.04,
+          "output": 50.19,
           "kind": "usd",
           "sourceKey": "gemini-nano-banana-2.1"
         },
         {
           "name": "Gemini Nano Banana 3",
           "cachedInput": 1,
-          "input": 10.03,
-          "output": 50.16,
+          "input": 10.04,
+          "output": 50.19,
           "kind": "usd",
           "sourceKey": "gemini-nano-banana-3"
         }
