@@ -476,7 +476,7 @@ async function boot() {
     return;
   }
   state.data = data;
-  data.vendors.forEach((v) => state.vendors.add(v.id));
+  state.vendors = new Set();
 
   document.getElementById('fx').textContent = data.fx.rate.toFixed(4);
   document.getElementById('updated').textContent = new Date(data.updatedAt).toLocaleString('zh-CN', { hour12: false });
@@ -504,7 +504,7 @@ function allRows() {
 function visibleRows() {
   const q = state.q.trim().toLowerCase();
   return allRows().filter(({ vendor, model }) => {
-    if (!state.vendors.has(vendor.id)) return false;
+    if (state.vendors.size && !state.vendors.has(vendor.id)) return false;
     if (!q) return true;
     return model.name.toLowerCase().includes(q) || vendor.name.toLowerCase().includes(q);
   });
@@ -512,7 +512,7 @@ function visibleRows() {
 
 function filtersActive() {
   if (!state.data) return false;
-  return Boolean(state.q.trim()) || state.vendors.size !== state.data.vendors.length || Boolean(state.sortCol);
+  return Boolean(state.q.trim()) || state.vendors.size > 0 || Boolean(state.sortCol);
 }
 
 function renderStats() {
@@ -535,11 +535,11 @@ function renderStats() {
 }
 
 function showingAllVendors() {
-  return state.data && state.vendors.size === state.data.vendors.length;
+  return state.vendors.size === 0;
 }
 
 function selectAllVendors() {
-  state.vendors = new Set(state.data.vendors.map((v) => v.id));
+  state.vendors = new Set();
 }
 
 function renderChips() {
