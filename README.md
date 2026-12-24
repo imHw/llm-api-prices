@@ -2,16 +2,19 @@
 
 > 🔗 **在线访问**：[https://imhw.github.io/llm-api-prices/](https://imhw.github.io/llm-api-prices/)
 
-主流旗舰大模型 API 价格对比看板。**人民币 / 百万 tokens**，每日自动更新，纯脚本实现，不依赖任何大模型 API。
+主流旗舰大模型 API 价格对比看板。**人民币 / 百万 tokens**，每天自动同步价格，并自动收录新发布模型。纯脚本实现，不依赖任何大模型 API。
 
 ## 数据来源
 
 | 来源 | 覆盖范围 | 更新方式 |
 | --- | --- | --- |
-| [litellm 社区价格库](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) | 全网海量模型实时官方计价（含 CDN 镜像容灾回退） | GitHub Actions 每日自动拉取 |
-| [OpenRouter API](https://openrouter.ai/models) | 实时动态补充最新旗舰模型、多阶梯计费与中外新发布模型 | 自动化抓取融合 |
-| [open.er-api.com](https://open.er-api.com) | USD → CNY 汇率 | 每日自动拉取（失败自动沿用历史汇率） |
-| `data/overrides.json` | 厂商官方人民币原价、DeepSeek 峰谷时段特殊定价 | 手动维护（自动与抓取模型融合） |
+| 各厂商官方定价页 | DeepSeek 峰谷价、智谱 / Kimi / 通义 / MiniMax 人民币原价 | GitHub Actions 自动抓取 |
+| [litellm 社区价格库](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) | 官方渠道美元计价，含长上下文阶梯价 | 自动拉取 |
+| [OpenRouter API](https://openrouter.ai/models) | 补全刚发布、尚未进入 litellm 的模型 | 自动抓取 |
+| [open.er-api.com](https://open.er-api.com) | USD → CNY 汇率 | 自动拉取（失败沿用历史汇率） |
+| `data/overrides.json` | 仅兜底自动源都没有的模型 | 可选，手动维护 |
+
+国内厂商优先使用官方人民币原价；海外厂商按当日汇率把美元价换算成人民币。新模型只要出现在官方定价页、LiteLLM 官方渠道或 OpenRouter 对应厂商列表中，就会自动进入看板，不必再改代码里的模型名单。
 
 ## 本地使用
 
@@ -33,13 +36,8 @@ python3 -m http.server 8000
    gh repo create llm-api-prices --public --source=. --push
    ```
 2. 仓库 **Settings → Pages → Build and deployment** 选择 **GitHub Actions**。
-3. 手动触发一次 **Actions → 每日更新价格并部署**，之后每天 UTC 00:30（北京 08:30）自动更新并发布。
+3. 之后每天北京时间 08:30 和 20:30 自动更新并发布。也可以在 **Actions → 每日更新价格并部署** 手动触发。
 
-## 如何手动改价格
+## 如何手动补一条价格
 
-只改 `data/overrides.json`（人民币原价 / 峰谷价 / litellm 覆盖不到的模型），然后：
-
-- 本地：运行 `node scripts/build-data.mjs` 并提交 `data/prices.json`；
-- 线上：提交 overrides 后在 Actions 手动触发一次工作流即可。
-
-构建脚本采用**智能自动抓取与动态模型发现机制**，厂商新发布的主流模型与计费阶梯无需手动维护即可自动捕获；若需指定特定模型或微调规则，可在 `scripts/build-data.mjs` 的 `VENDORS_CONFIG` 中配置。
+只有自动源都抓不到的模型，才需要写进 `data/overrides.json`。提交后工作流会自动重跑；本地则执行 `node scripts/build-data.mjs`。
