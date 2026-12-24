@@ -244,6 +244,7 @@
   .board {
     border: 1px solid var(--line); border-radius: 16px; overflow: visible;
     background: var(--board-bg); box-shadow: var(--shadow);
+    scroll-margin-top: calc(var(--controls-h, 0px) + 8px);
   }
   .scroll { overflow: visible; }
   table { width: 100%; border-collapse: collapse; min-width: 760px; }
@@ -307,6 +308,8 @@
   }
   .card-top { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
   .card-vendor { font-size: 12px; color: var(--ink-faint); font-weight: 600; }
+  .card-vendor a { color: var(--ink-dim); text-decoration: none; border-bottom: 1px dashed var(--line-strong); }
+  .card-vendor a:hover { color: var(--accent); }
   .card-model { font-size: 15px; font-weight: 700; margin-top: 2px; }
   .card-prices {
     display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -534,23 +537,34 @@ function renderStats() {
 function renderChips() {
   const box = document.getElementById('vendorChips');
   const allOn = state.vendors.size === state.data.vendors.length;
-  box.innerHTML =
-    `<button type="button" class="chip all${allOn ? ' on' : ''}" data-all="1">全部</button>` +
-    state.data.vendors.map((v) =>
-      `<button type="button" class="chip${state.vendors.has(v.id) ? ' on' : ''}" data-v="${esc(v.id)}">${esc(v.name)}</button>`
-    ).join('');
-  box.querySelectorAll('.chip').forEach((chip) =>
-    chip.addEventListener('click', () => {
-      if (chip.dataset.all) {
-        state.data.vendors.forEach((v) => state.vendors.add(v.id));
-      } else {
-        const id = chip.dataset.v;
-        state.vendors.has(id) ? state.vendors.delete(id) : state.vendors.add(id);
-      }
-      renderChips();
-      render();
-      syncStick();
-    }));
+  if (!box.dataset.ready) {
+    box.innerHTML =
+      `<button type="button" class="chip all" data-all="1">全部</button>` +
+      state.data.vendors.map((v) =>
+        `<button type="button" class="chip" data-v="${esc(v.id)}">${esc(v.name)}</button>`
+      ).join('');
+    box.querySelectorAll('.chip').forEach((chip) =>
+      chip.addEventListener('click', () => {
+        if (chip.dataset.all) {
+          state.data.vendors.forEach((v) => state.vendors.add(v.id));
+        } else {
+          const id = chip.dataset.v;
+          state.vendors.has(id) ? state.vendors.delete(id) : state.vendors.add(id);
+        }
+        renderChips();
+        render();
+        syncStick();
+      }));
+    box.dataset.ready = '1';
+  }
+  const allChip = box.querySelector('.chip.all');
+  allChip.classList.toggle('on', allOn);
+  allChip.setAttribute('aria-pressed', allOn ? 'true' : 'false');
+  box.querySelectorAll('.chip[data-v]').forEach((chip) => {
+    const on = state.vendors.has(chip.dataset.v);
+    chip.classList.toggle('on', on);
+    chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
 }
 
 function kindTag(kind) {
@@ -652,7 +666,7 @@ function cardHtml(r, vendor = r.vendor) {
   return `<article class="card">
     <div class="card-top">
       <div>
-        <div class="card-vendor">${esc(vendor.name)}</div>
+        <div class="card-vendor">${esc(vendor.name)}${vendor.homepage ? ` · <a href="${esc(vendor.homepage)}" target="_blank" rel="noopener">官方定价 ↗</a>` : ''}</div>
         <div class="card-model">${esc(r.model.name)}${kindTag(r.model.kind)}</div>
       </div>
     </div>
