@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:16:28.867Z",
+  "updatedAt": "2026-12-24T03:25:52.628Z",
   "fx": {
     "rate": 6.711443,
     "updatedAt": "Thu, 24 Dec 2026 00:02:31 +0000"
@@ -29,14 +29,14 @@
       "id": "deepseek",
       "name": "DeepSeek",
       "region": "cn",
-      "homepage": "https://api-docs.deepseek.com/quick_start/pricing",
+      "homepage": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
       "models": [
         {
           "name": "DeepSeek V4 Pro · 低峰",
           "kind": "offpeak",
           "cachedInput": 0.15,
-          "input": 4.43,
-          "output": 13.29,
+          "input": 4.5,
+          "output": 13.5,
           "sourceKey": "deepseek-v4-pro",
           "official": true
         },
@@ -44,8 +44,8 @@
           "name": "DeepSeek V4 Pro · 高峰",
           "kind": "peak",
           "cachedInput": 0.3,
-          "input": 8.86,
-          "output": 26.58,
+          "input": 9,
+          "output": 27,
           "sourceKey": "deepseek-v4-pro",
           "official": true
         },
@@ -53,8 +53,8 @@
           "name": "DeepSeek V4.1 Flash · 低峰",
           "kind": "offpeak",
           "cachedInput": 0.02,
-          "input": 1.01,
-          "output": 4.03,
+          "input": 1,
+          "output": 4,
           "sourceKey": "deepseek-flash",
           "official": true
         },
@@ -62,8 +62,8 @@
           "name": "DeepSeek V4.1 Flash · 高峰",
           "kind": "peak",
           "cachedInput": 0.04,
-          "input": 2.01,
-          "output": 8.05,
+          "input": 2,
+          "output": 8,
           "sourceKey": "deepseek-flash",
           "official": true
         },
@@ -159,6 +159,16 @@
           "official": true
         },
         {
+          "name": "GLM-4 Flash 250414",
+          "cachedInput": null,
+          "input": 0,
+          "output": 0,
+          "kind": "cny",
+          "sourceKey": "glm4flash250414",
+          "canon": "glm4flash250414",
+          "official": true
+        },
+        {
           "name": "GLM-4 Flashx 250414",
           "cachedInput": 0.05,
           "input": 0.1,
@@ -189,6 +199,16 @@
           "official": true
         },
         {
+          "name": "GLM-4.1v Thinking Flash",
+          "cachedInput": null,
+          "input": 0,
+          "output": 0,
+          "kind": "cny",
+          "sourceKey": "glm41vthinkingflash",
+          "canon": "glm41vthinkingflash",
+          "official": true
+        },
+        {
           "name": "GLM-4.1v Thinking Flashx",
           "cachedInput": null,
           "input": 2,
@@ -199,33 +219,143 @@
           "official": true
         },
         {
-          "name": "GLM-4.5v",
+          "name": "GLM-4.5 Air · [32K,128K) 输入",
+          "cachedInput": 0.24,
+          "input": 1.2,
+          "output": 8,
+          "kind": "cny",
+          "sourceKey": "glm45air",
+          "canon": "glm45air",
+          "official": true
+        },
+        {
+          "name": "GLM-4.5 Air · <32k 输入 · 输出<0.2k",
+          "cachedInput": 0.16,
+          "input": 0.8,
+          "output": 2,
+          "kind": "cny",
+          "sourceKey": "glm45air",
+          "canon": "glm45air",
+          "official": true
+        },
+        {
+          "name": "GLM-4.5 Air · <32k 输入 · 输出≥0.2k",
+          "cachedInput": 0.16,
+          "input": 0.8,
+          "output": 6,
+          "kind": "cny",
+          "sourceKey": "glm45air",
+          "canon": "glm45air",
+          "official": true
+        },
+        {
+          "name": "GLM-4.5v · [32K,64K) 输入",
+          "cachedInput": 0.8,
+          "input": 4,
+          "output": 12,
+          "kind": "cny",
+          "sourceKey": "glm45v",
+          "canon": "glm45v",
+          "official": true
+        },
+        {
+          "name": "GLM-4.5v · <32k 输入",
           "cachedInput": 0.4,
           "input": 2,
           "output": 6,
           "kind": "cny",
-          "sourceKey": "zai/glm-4.5v",
-          "canon": "glm-4.5v",
+          "sourceKey": "glm45v",
+          "canon": "glm45v",
           "official": true
         },
         {
-          "name": "GLM-4.6v",
+          "name": "GLM-4.6v · [32K,128K) 输入",
+          "cachedInput": 0.4,
+          "input": 2,
+          "output": 6,
+          "kind": "cny",
+          "sourceKey": "glm46v",
+          "canon": "glm46v",
+          "official": true
+        },
+        {
+          "name": "GLM-4.6v · <32k 输入",
           "cachedInput": 0.2,
           "input": 1,
           "output": 3,
           "kind": "cny",
-          "sourceKey": "z-ai/glm-4.6v",
-          "canon": "glm-4.6v",
+          "sourceKey": "glm46v",
+          "canon": "glm46v",
           "official": true
         },
         {
-          "name": "GLM-4.6v Flashx",
+          "name": "GLM-4.6v Flash",
+          "cachedInput": 0,
+          "input": 0,
+          "output": 0,
+          "kind": "cny",
+          "sourceKey": "glm46vflash",
+          "canon": "glm46vflash",
+          "official": true
+        },
+        {
+          "name": "GLM-4.6v Flashx · [32K,128K) 输入",
+          "cachedInput": 0.03,
+          "input": 0.3,
+          "output": 3,
+          "kind": "cny",
+          "sourceKey": "glm46vflashx",
+          "canon": "glm46vflashx",
+          "official": true
+        },
+        {
+          "name": "GLM-4.6v Flashx · <32k 输入",
           "cachedInput": 0.03,
           "input": 0.15,
           "output": 1.5,
           "kind": "cny",
           "sourceKey": "glm46vflashx",
           "canon": "glm46vflashx",
+          "official": true
+        },
+        {
+          "name": "GLM-4.7 · [32K,200K) 输入",
+          "cachedInput": 0.8,
+          "input": 4,
+          "output": 16,
+          "kind": "cny",
+          "sourceKey": "glm47",
+          "canon": "glm47",
+          "official": true
+        },
+        {
+          "name": "GLM-4.7 · <32k 输入 · 输出<0.2k",
+          "cachedInput": 0.4,
+          "input": 2,
+          "output": 8,
+          "kind": "cny",
+          "sourceKey": "glm47",
+          "canon": "glm47",
+          "official": true
+        },
+        {
+          "name": "GLM-4.7 · <32k 输入 · 输出≥0.2k",
+          "cachedInput": 0.6,
+          "input": 3,
+          "output": 14,
+          "kind": "cny",
+          "sourceKey": "glm47",
+          "canon": "glm47",
+          "official": true
+        },
+        {
+          "name": "GLM-4.7 Flash",
+          "cachedInput": 0,
+          "input": 0,
+          "output": 0,
+          "kind": "cny",
+          "sourceKey": "glm47flash",
+          "canon": "glm47flash",
           "official": true
         },
         {
@@ -239,6 +369,16 @@
           "official": true
         },
         {
+          "name": "GLM-4v Flash",
+          "cachedInput": null,
+          "input": 0,
+          "output": 0,
+          "kind": "cny",
+          "sourceKey": "glm4vflash",
+          "canon": "glm4vflash",
+          "official": true
+        },
+        {
           "name": "GLM-4v Plus 0111",
           "cachedInput": 2,
           "input": 4,
@@ -249,17 +389,27 @@
           "official": true
         },
         {
-          "name": "GLM-5",
+          "name": "GLM-5 · <32k 输入",
           "cachedInput": 1,
           "input": 4,
           "output": 18,
           "kind": "cny",
-          "sourceKey": "zai/glm-5",
-          "canon": "glm-5",
+          "sourceKey": "glm5",
+          "canon": "glm5",
           "official": true
         },
         {
-          "name": "GLM-5 Turbo",
+          "name": "GLM-5 · ≥32k 输入",
+          "cachedInput": 1.5,
+          "input": 6,
+          "output": 22,
+          "kind": "cny",
+          "sourceKey": "glm5",
+          "canon": "glm5",
+          "official": true
+        },
+        {
+          "name": "GLM-5 Turbo · <32k 输入",
           "cachedInput": 1.2,
           "input": 5,
           "output": 22,
@@ -269,13 +419,33 @@
           "official": true
         },
         {
-          "name": "GLM-5.1",
+          "name": "GLM-5 Turbo · ≥32k 输入",
+          "cachedInput": 1.8,
+          "input": 7,
+          "output": 26,
+          "kind": "cny",
+          "sourceKey": "glm5turbo",
+          "canon": "glm5turbo",
+          "official": true
+        },
+        {
+          "name": "GLM-5.1 · <32k 输入",
           "cachedInput": 1.3,
           "input": 6,
           "output": 24,
           "kind": "cny",
-          "sourceKey": "zai/glm-5.1",
-          "canon": "glm-5.1",
+          "sourceKey": "glm51",
+          "canon": "glm51",
+          "official": true
+        },
+        {
+          "name": "GLM-5.1 · ≥32k 输入",
+          "cachedInput": 2,
+          "input": 8,
+          "output": 28,
+          "kind": "cny",
+          "sourceKey": "glm51",
+          "canon": "glm51",
           "official": true
         },
         {
@@ -284,8 +454,8 @@
           "input": 8,
           "output": 28,
           "kind": "cny",
-          "sourceKey": "zai/glm-5.2",
-          "canon": "glm-5.2",
+          "sourceKey": "glm52",
+          "canon": "glm52",
           "official": true
         },
         {
@@ -294,8 +464,8 @@
           "input": 8,
           "output": 28,
           "kind": "cny",
-          "sourceKey": "zai/glm-5.3",
-          "canon": "glm-5.3",
+          "sourceKey": "glm53",
+          "canon": "glm53",
           "official": true
         },
         {
@@ -304,8 +474,8 @@
           "input": 0.8,
           "output": 2.8,
           "kind": "cny",
-          "sourceKey": "zai/glm-5.3-flash",
-          "canon": "glm-5.3-flash",
+          "sourceKey": "glm53flash",
+          "canon": "glm53flash",
           "official": true
         },
         {
@@ -314,8 +484,8 @@
           "input": 2,
           "output": 7,
           "kind": "cny",
-          "sourceKey": "z-ai/glm-5.3-flashx",
-          "canon": "glm-5.3-flashx",
+          "sourceKey": "glm53flashx",
+          "canon": "glm53flashx",
           "official": true
         },
         {
@@ -324,8 +494,8 @@
           "input": 2,
           "output": 7,
           "kind": "cny",
-          "sourceKey": "z-ai/glm-5.3-flashx-legal",
-          "canon": "glm-5.3-flashx-legal",
+          "sourceKey": "glm53flashxlegal",
+          "canon": "glm53flashxlegal",
           "official": true
         },
         {
@@ -334,18 +504,28 @@
           "input": 8,
           "output": 28,
           "kind": "cny",
-          "sourceKey": "zai/glm-5.4",
-          "canon": "glm-5.4",
+          "sourceKey": "glm54",
+          "canon": "glm54",
           "official": true
         },
         {
-          "name": "GLM-5v Turbo",
+          "name": "GLM-5v Turbo · <32k 输入",
           "cachedInput": 1.2,
           "input": 5,
           "output": 22,
           "kind": "cny",
-          "sourceKey": "zai/glm-5v-turbo",
-          "canon": "glm-5v-turbo",
+          "sourceKey": "glm5vturbo",
+          "canon": "glm5vturbo",
+          "official": true
+        },
+        {
+          "name": "GLM-5v Turbo · ≥32k 输入",
+          "cachedInput": 1.8,
+          "input": 7,
+          "output": 26,
+          "kind": "cny",
+          "sourceKey": "glm5vturbo",
+          "canon": "glm5vturbo",
           "official": true
         },
         {
@@ -356,15 +536,6 @@
           "kind": "usd",
           "sourceKey": "zai/glm-4.5",
           "canon": "glm-4.5"
-        },
-        {
-          "name": "GLM-4.5 Air",
-          "cachedInput": null,
-          "input": 1.34,
-          "output": 7.38,
-          "kind": "usd",
-          "sourceKey": "zai/glm-4.5-air",
-          "canon": "glm-4.5-air"
         },
         {
           "name": "GLM-4.5 Airx",
@@ -392,24 +563,6 @@
           "kind": "usd",
           "sourceKey": "zai/glm-4.6",
           "canon": "glm-4.6"
-        },
-        {
-          "name": "GLM-4.7",
-          "cachedInput": 0.74,
-          "input": 4.03,
-          "output": 14.77,
-          "kind": "usd",
-          "sourceKey": "zai/glm-4.7",
-          "canon": "glm-4.7"
-        },
-        {
-          "name": "GLM-4.7 Flash",
-          "cachedInput": null,
-          "input": 0.41,
-          "output": 2.68,
-          "kind": "usd",
-          "sourceKey": "z-ai/glm-4.7-flash",
-          "canon": "glm-4.7-flash"
         },
         {
           "name": "GLM-4.32b 0414.128k",
@@ -452,8 +605,8 @@
           "input": 20,
           "output": 100,
           "kind": "cny",
-          "sourceKey": "moonshot/kimi-k3",
-          "canon": "kimi-k3",
+          "sourceKey": "kimik3",
+          "canon": "kimik3",
           "official": true
         },
         {
@@ -462,8 +615,8 @@
           "input": 13,
           "output": 68,
           "kind": "cny",
-          "sourceKey": "moonshot/kimi-k3.1-pro",
-          "canon": "kimi-k3.1-pro",
+          "sourceKey": "kimik31pro",
+          "canon": "kimik31pro",
           "official": true
         },
         {
@@ -472,8 +625,8 @@
           "input": 26,
           "output": 136,
           "kind": "cny",
-          "sourceKey": "moonshot/kimi-k3.1-pro-highspeed",
-          "canon": "kimi-k3.1-pro-highspeed",
+          "sourceKey": "kimik31prohighspeed",
+          "canon": "kimik31prohighspeed",
           "official": true
         },
         {
@@ -522,7 +675,117 @@
       "homepage": "https://help.aliyun.com/zh/model-studio/model-pricing",
       "models": [
         {
-          "name": "Qwen 3 Vl Plus",
+          "name": "Qwen 1.5b · >256k 输入",
+          "cachedInput": null,
+          "input": 14,
+          "output": 42,
+          "kind": "cny",
+          "sourceKey": "qwen15b",
+          "canon": "qwen15b",
+          "official": true
+        },
+        {
+          "name": "Qwen 1.5b · ≤1m 输入",
+          "cachedInput": null,
+          "input": 30,
+          "output": 60,
+          "kind": "cny",
+          "sourceKey": "qwen15b",
+          "canon": "qwen15b",
+          "official": true
+        },
+        {
+          "name": "Qwen 1.5b · ≤32k 输入",
+          "cachedInput": null,
+          "input": 6,
+          "output": 24,
+          "kind": "cny",
+          "sourceKey": "qwen15b",
+          "canon": "qwen15b",
+          "official": true
+        },
+        {
+          "name": "Qwen 1.5b · ≤200k 输入",
+          "cachedInput": null,
+          "input": 10.492,
+          "output": 32.974,
+          "kind": "cny",
+          "sourceKey": "qwen15b",
+          "canon": "qwen15b",
+          "official": true
+        },
+        {
+          "name": "Qwen 1.5b · ≤256k 输入",
+          "cachedInput": null,
+          "input": 7,
+          "output": 21,
+          "kind": "cny",
+          "sourceKey": "qwen15b",
+          "canon": "qwen15b",
+          "official": true
+        },
+        {
+          "name": "Qwen 1.5b · 32k–198k 输入",
+          "cachedInput": null,
+          "input": 6,
+          "output": 22,
+          "kind": "cny",
+          "sourceKey": "qwen15b",
+          "canon": "qwen15b",
+          "official": true
+        },
+        {
+          "name": "Qwen 1.5b · 32k–200k 输入",
+          "cachedInput": null,
+          "input": 8,
+          "output": 28,
+          "kind": "cny",
+          "sourceKey": "qwen15b",
+          "canon": "qwen15b",
+          "official": true
+        },
+        {
+          "name": "Qwen 3 Coder Flash · >256k 输入",
+          "cachedInput": null,
+          "input": 5,
+          "output": 25,
+          "kind": "cny",
+          "sourceKey": "qwen3coderflash",
+          "canon": "qwen3coderflash",
+          "official": true
+        },
+        {
+          "name": "Qwen 3 Coder Flash · ≤32k 输入",
+          "cachedInput": null,
+          "input": 1,
+          "output": 4,
+          "kind": "cny",
+          "sourceKey": "qwen3coderflash",
+          "canon": "qwen3coderflash",
+          "official": true
+        },
+        {
+          "name": "Qwen 3 Coder Flash · 32k–128k 输入",
+          "cachedInput": null,
+          "input": 1.5,
+          "output": 6,
+          "kind": "cny",
+          "sourceKey": "qwen3coderflash",
+          "canon": "qwen3coderflash",
+          "official": true
+        },
+        {
+          "name": "Qwen 3 Coder Flash · 128k–256k 输入",
+          "cachedInput": null,
+          "input": 2.5,
+          "output": 10,
+          "kind": "cny",
+          "sourceKey": "qwen3coderflash",
+          "canon": "qwen3coderflash",
+          "official": true
+        },
+        {
+          "name": "Qwen 3 Vl Plus · ≤32k 输入",
           "cachedInput": null,
           "input": 1,
           "output": 10,
@@ -532,133 +795,333 @@
           "official": true
         },
         {
-          "name": "Qwen 3.5 Flash",
+          "name": "Qwen 3 Vl Plus · 32k–128k 输入",
+          "cachedInput": null,
+          "input": 1.5,
+          "output": 15,
+          "kind": "cny",
+          "sourceKey": "qwen3vlplus",
+          "canon": "qwen3vlplus",
+          "official": true
+        },
+        {
+          "name": "Qwen 3 Vl Plus · 128k–256k 输入",
+          "cachedInput": null,
+          "input": 3,
+          "output": 30,
+          "kind": "cny",
+          "sourceKey": "qwen3vlplus",
+          "canon": "qwen3vlplus",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.5 Flash · >256k 输入",
+          "cachedInput": null,
+          "input": 1.2,
+          "output": 12,
+          "kind": "cny",
+          "sourceKey": "qwen35flash",
+          "canon": "qwen35flash",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.5 Flash · ≤128k 输入",
           "cachedInput": null,
           "input": 0.2,
           "output": 2,
           "kind": "cny",
-          "sourceKey": "dashscope/qwen3.5-flash",
-          "canon": "qwen3.5-flash",
+          "sourceKey": "qwen35flash",
+          "canon": "qwen35flash",
           "official": true
         },
         {
-          "name": "Qwen 3.5.27b",
+          "name": "Qwen 3.5 Flash · 128k–256k 输入",
+          "cachedInput": null,
+          "input": 0.8,
+          "output": 8,
+          "kind": "cny",
+          "sourceKey": "qwen35flash",
+          "canon": "qwen35flash",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.5 Plus · >256k 输入",
+          "cachedInput": null,
+          "input": 4,
+          "output": 24,
+          "kind": "cny",
+          "sourceKey": "qwen35plus",
+          "canon": "qwen35plus",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.5 Plus · ≤128k 输入",
+          "cachedInput": null,
+          "input": 0.8,
+          "output": 4.8,
+          "kind": "cny",
+          "sourceKey": "qwen35plus",
+          "canon": "qwen35plus",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.5 Plus · 128k–256k 输入",
+          "cachedInput": null,
+          "input": 2,
+          "output": 12,
+          "kind": "cny",
+          "sourceKey": "qwen35plus",
+          "canon": "qwen35plus",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.5.27b · ≤128k 输入",
           "cachedInput": null,
           "input": 0.6,
           "output": 4.8,
           "kind": "cny",
-          "sourceKey": "qwen/qwen3.5-27b",
-          "canon": "qwen3.5-27b",
+          "sourceKey": "qwen3527b",
+          "canon": "qwen3527b",
           "official": true
         },
         {
-          "name": "Qwen 3.5.35b A3b",
-          "cachedInput": 0.34,
+          "name": "Qwen 3.5.27b · 128k–256k 输入",
+          "cachedInput": null,
+          "input": 1.8,
+          "output": 14.4,
+          "kind": "cny",
+          "sourceKey": "qwen3527b",
+          "canon": "qwen3527b",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.5.35b A3b · ≤128k 输入",
+          "cachedInput": null,
           "input": 0.4,
           "output": 3.2,
           "kind": "cny",
-          "sourceKey": "qwen/qwen3.5-35b-a3b",
-          "canon": "qwen3.5-35b-a3b",
+          "sourceKey": "qwen3535ba3b",
+          "canon": "qwen3535ba3b",
           "official": true
         },
         {
-          "name": "Qwen 3.5.122b A10b",
+          "name": "Qwen 3.5.35b A3b · 128k–256k 输入",
+          "cachedInput": null,
+          "input": 1.6,
+          "output": 12.8,
+          "kind": "cny",
+          "sourceKey": "qwen3535ba3b",
+          "canon": "qwen3535ba3b",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.5.122b A10b · ≤128k 输入",
           "cachedInput": null,
           "input": 0.8,
           "output": 6.4,
           "kind": "cny",
-          "sourceKey": "qwen/qwen3.5-122b-a10b",
-          "canon": "qwen3.5-122b-a10b",
+          "sourceKey": "qwen35122ba10b",
+          "canon": "qwen35122ba10b",
           "official": true
         },
         {
-          "name": "Qwen 3.5.397b A17b",
-          "cachedInput": 1.48,
+          "name": "Qwen 3.5.122b A10b · 128k–256k 输入",
+          "cachedInput": null,
+          "input": 2,
+          "output": 16,
+          "kind": "cny",
+          "sourceKey": "qwen35122ba10b",
+          "canon": "qwen35122ba10b",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.5.397b A17b · ≤128k 输入",
+          "cachedInput": null,
           "input": 1.2,
           "output": 7.2,
           "kind": "cny",
-          "sourceKey": "qwen/qwen3.5-397b-a17b",
-          "canon": "qwen3.5-397b-a17b",
+          "sourceKey": "qwen35397ba17b",
+          "canon": "qwen35397ba17b",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.5.397b A17b · 128k–256k 输入",
+          "cachedInput": null,
+          "input": 3,
+          "output": 18,
+          "kind": "cny",
+          "sourceKey": "qwen35397ba17b",
+          "canon": "qwen35397ba17b",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.6 Flash · >256k 输入",
+          "cachedInput": null,
+          "input": 4.8,
+          "output": 28.8,
+          "kind": "cny",
+          "sourceKey": "qwen36flash",
+          "canon": "qwen36flash",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.6 Flash · ≤256k 输入",
+          "cachedInput": null,
+          "input": 1.2,
+          "output": 7.2,
+          "kind": "cny",
+          "sourceKey": "qwen36flash",
+          "canon": "qwen36flash",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.6 Plus · >256k 输入",
+          "cachedInput": null,
+          "input": 8,
+          "output": 48,
+          "kind": "cny",
+          "sourceKey": "qwen36plus",
+          "canon": "qwen36plus",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.6 Plus · ≤256k 输入",
+          "cachedInput": null,
+          "input": 2,
+          "output": 12,
+          "kind": "cny",
+          "sourceKey": "qwen36plus",
+          "canon": "qwen36plus",
           "official": true
         },
         {
           "name": "Qwen 3.6.27b",
-          "cachedInput": 0.67,
+          "cachedInput": null,
           "input": 3,
           "output": 18,
           "kind": "cny",
-          "sourceKey": "qwen/qwen3.6-27b",
-          "canon": "qwen3.6-27b",
+          "sourceKey": "qwen3627b",
+          "canon": "qwen3627b",
           "official": true
         },
         {
           "name": "Qwen 3.6.35b A3b",
-          "cachedInput": 0.72,
+          "cachedInput": null,
           "input": 1.8,
           "output": 10.8,
           "kind": "cny",
-          "sourceKey": "qwen/qwen3.6-35b-a3b",
-          "canon": "qwen3.6-35b-a3b",
+          "sourceKey": "qwen3635ba3b",
+          "canon": "qwen3635ba3b",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.7 Flash · >256k 输入",
+          "cachedInput": null,
+          "input": 1.2,
+          "output": 4.8,
+          "kind": "cny",
+          "sourceKey": "qwen37flash",
+          "canon": "qwen37flash",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.7 Flash · ≤32k 输入",
+          "cachedInput": null,
+          "input": 0.2,
+          "output": 0.8,
+          "kind": "cny",
+          "sourceKey": "qwen37flash",
+          "canon": "qwen37flash",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.7 Flash · 32k–256k 输入",
+          "cachedInput": null,
+          "input": 0.6,
+          "output": 2.4,
+          "kind": "cny",
+          "sourceKey": "qwen37flash",
+          "canon": "qwen37flash",
           "official": true
         },
         {
           "name": "Qwen 3.7 Max",
-          "cachedInput": 3.36,
+          "cachedInput": null,
           "input": 12,
           "output": 36,
           "kind": "cny",
-          "sourceKey": "dashscope/qwen3.7-max",
-          "canon": "qwen3.7-max",
+          "sourceKey": "qwen37max",
+          "canon": "qwen37max",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.7 Plus · >256k 输入",
+          "cachedInput": null,
+          "input": 6,
+          "output": 24,
+          "kind": "cny",
+          "sourceKey": "qwen37plus",
+          "canon": "qwen37plus",
+          "official": true
+        },
+        {
+          "name": "Qwen 3.7 Plus · ≤256k 输入",
+          "cachedInput": null,
+          "input": 2,
+          "output": 8,
+          "kind": "cny",
+          "sourceKey": "qwen37plus",
+          "canon": "qwen37plus",
           "official": true
         },
         {
           "name": "Qwen 3.8 Flash",
-          "cachedInput": 0.11,
+          "cachedInput": null,
           "input": 0.8,
           "output": 2.7,
           "kind": "cny",
-          "sourceKey": "dashscope/qwen3.8-flash",
-          "canon": "qwen3.8-flash",
+          "sourceKey": "qwen38flash",
+          "canon": "qwen38flash",
           "official": true
         },
         {
           "name": "Qwen 3.8 Max",
-          "cachedInput": 1.68,
+          "cachedInput": null,
           "input": 12,
           "output": 36,
           "kind": "cny",
-          "sourceKey": "dashscope/qwen3.8-max",
-          "canon": "qwen3.8-max",
+          "sourceKey": "qwen38max",
+          "canon": "qwen38max",
           "official": true
         },
         {
           "name": "Qwen 3.8.2.4t A95b",
-          "cachedInput": 1.68,
+          "cachedInput": null,
           "input": 12,
           "output": 36,
           "kind": "cny",
-          "sourceKey": "qwen/qwen3.8-2.4t-a95b",
-          "canon": "qwen3.8.2.4t-a95b",
+          "sourceKey": "qwen3824ta95b",
+          "canon": "qwen3824ta95b",
           "official": true
         },
         {
           "name": "Qwen 3.8.27b",
-          "cachedInput": 0.4,
+          "cachedInput": null,
           "input": 3,
           "output": 12,
           "kind": "cny",
-          "sourceKey": "qwen/qwen3.8-27b",
-          "canon": "qwen3.8-27b",
+          "sourceKey": "qwen3827b",
+          "canon": "qwen3827b",
           "official": true
         },
         {
           "name": "Qwen 4 Max",
-          "cachedInput": 0.5,
+          "cachedInput": null,
           "input": 10,
           "output": 30,
           "kind": "cny",
-          "sourceKey": "dashscope/qwen4-max",
-          "canon": "qwen4-max",
+          "sourceKey": "qwen4max",
+          "canon": "qwen4max",
           "official": true
         },
         {
@@ -667,15 +1130,35 @@
           "input": 0.4,
           "output": 2.4,
           "kind": "cny",
-          "sourceKey": "qwen/qwen4-35b-a3b",
-          "canon": "qwen4-35b-a3b",
+          "sourceKey": "qwen435ba3b",
+          "canon": "qwen435ba3b",
           "official": true
         },
         {
-          "name": "Qwen Flash",
+          "name": "Qwen Flash · >256k 输入",
+          "cachedInput": null,
+          "input": 1.2,
+          "output": 12,
+          "kind": "cny",
+          "sourceKey": "qwenflash",
+          "canon": "qwenflash",
+          "official": true
+        },
+        {
+          "name": "Qwen Flash · ≤128k 输入",
           "cachedInput": null,
           "input": 0.15,
           "output": 1.5,
+          "kind": "cny",
+          "sourceKey": "qwenflash",
+          "canon": "qwenflash",
+          "official": true
+        },
+        {
+          "name": "Qwen Flash · 128k–256k 输入",
+          "cachedInput": null,
+          "input": 0.6,
+          "output": 6,
           "kind": "cny",
           "sourceKey": "qwenflash",
           "canon": "qwenflash",
@@ -693,22 +1176,42 @@
         },
         {
           "name": "Qwen Max",
-          "cachedInput": 2.15,
+          "cachedInput": null,
           "input": 2.4,
           "output": 9.6,
           "kind": "cny",
-          "sourceKey": "dashscope/qwen-max",
-          "canon": "qwen-max",
+          "sourceKey": "qwenmax",
+          "canon": "qwenmax",
           "official": true
         },
         {
-          "name": "Qwen Plus",
+          "name": "Qwen Plus · >256k 输入",
+          "cachedInput": null,
+          "input": 4.8,
+          "output": 48,
+          "kind": "cny",
+          "sourceKey": "qwenplus",
+          "canon": "qwenplus",
+          "official": true
+        },
+        {
+          "name": "Qwen Plus · ≤128k 输入",
           "cachedInput": null,
           "input": 0.8,
           "output": 2,
           "kind": "cny",
-          "sourceKey": "dashscope/qwen-plus-2025-01-25",
-          "canon": "qwen-plus",
+          "sourceKey": "qwenplus",
+          "canon": "qwenplus",
+          "official": true
+        },
+        {
+          "name": "Qwen Plus · 128k–256k 输入",
+          "cachedInput": null,
+          "input": 2.4,
+          "output": 20,
+          "kind": "cny",
+          "sourceKey": "qwenplus",
+          "canon": "qwenplus",
           "official": true
         },
         {
@@ -757,24 +1260,6 @@
           "canon": "qwen3-coder-30b-a3b-instruct"
         },
         {
-          "name": "Qwen 3 Coder Flash · >32k 输入",
-          "cachedInput": 0.44,
-          "input": 2.18,
-          "output": 10.91,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3-coder-flash",
-          "canon": "qwen3-coder-flash"
-        },
-        {
-          "name": "Qwen 3 Coder Flash · ≤32k 输入",
-          "cachedInput": 0.26,
-          "input": 1.31,
-          "output": 6.54,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3-coder-flash",
-          "canon": "qwen3-coder-flash"
-        },
-        {
           "name": "Qwen 3 Coder Next",
           "cachedInput": 0.47,
           "input": 0.81,
@@ -786,20 +1271,11 @@
         {
           "name": "Qwen 3 Next 80b A3b Instruct",
           "cachedInput": null,
-          "input": 1.01,
-          "output": 8.05,
+          "input": 0.6,
+          "output": 7.38,
           "kind": "usd",
-          "sourceKey": "qwencloud/qwen3-next-80b-a3b-instruct",
+          "sourceKey": "qwen/qwen3-next-80b-a3b-instruct",
           "canon": "qwen3-next-80b-a3b-instruct"
-        },
-        {
-          "name": "Qwen 3 Next 80b A3b Thinking",
-          "cachedInput": null,
-          "input": 1.01,
-          "output": 8.05,
-          "kind": "usd",
-          "sourceKey": "qwencloud/qwen3-next-80b-a3b-thinking",
-          "canon": "qwen3-next-80b-a3b-thinking"
         },
         {
           "name": "Qwen 3 Vl 8b Instruct",
@@ -820,40 +1296,13 @@
           "canon": "qwen3-vl-30b-a3b-instruct"
         },
         {
-          "name": "Qwen 3 Vl 32b Instruct",
-          "cachedInput": null,
-          "input": 1.07,
-          "output": 4.3,
-          "kind": "usd",
-          "sourceKey": "qwencloud/qwen3-vl-32b-instruct",
-          "canon": "qwen3-vl-32b-instruct"
-        },
-        {
-          "name": "Qwen 3 Vl 32b Thinking",
-          "cachedInput": null,
-          "input": 1.07,
-          "output": 19.26,
-          "kind": "usd",
-          "sourceKey": "qwencloud/qwen3-vl-32b-thinking",
-          "canon": "qwen3-vl-32b-thinking"
-        },
-        {
           "name": "Qwen 3 Vl 235b A22b Instruct",
-          "cachedInput": null,
-          "input": 2.68,
-          "output": 10.74,
+          "cachedInput": 0.67,
+          "input": 1.41,
+          "output": 12.75,
           "kind": "usd",
-          "sourceKey": "qwencloud/qwen3-vl-235b-a22b-instruct",
+          "sourceKey": "qwen/qwen3-vl-235b-a22b-instruct",
           "canon": "qwen3-vl-235b-a22b-instruct"
-        },
-        {
-          "name": "Qwen 3 Vl 235b A22b Thinking",
-          "cachedInput": null,
-          "input": 2.68,
-          "output": 26.85,
-          "kind": "usd",
-          "sourceKey": "qwencloud/qwen3-vl-235b-a22b-thinking",
-          "canon": "qwen3-vl-235b-a22b-thinking"
         },
         {
           "name": "Qwen 3.5 Flash 02.23",
@@ -863,24 +1312,6 @@
           "kind": "usd",
           "sourceKey": "qwen/qwen3.5-flash-02-23",
           "canon": "qwen3.5-flash-02.23"
-        },
-        {
-          "name": "Qwen 3.5 Plus · >256k 输入",
-          "cachedInput": null,
-          "input": 2.52,
-          "output": 15.1,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3.5-plus-20260420",
-          "canon": "qwen3.5-plus"
-        },
-        {
-          "name": "Qwen 3.5 Plus · ≤256k 输入",
-          "cachedInput": null,
-          "input": 2.01,
-          "output": 12.08,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3.5-plus-20260420",
-          "canon": "qwen3.5-plus"
         },
         {
           "name": "Qwen 3.5 Plus 02.15 · >256k 输入",
@@ -908,78 +1339,6 @@
           "kind": "usd",
           "sourceKey": "qwen/qwen3.5-9b",
           "canon": "qwen3.5-9b"
-        },
-        {
-          "name": "Qwen 3.6 Flash · >256k 输入",
-          "cachedInput": null,
-          "input": 5.03,
-          "output": 20.13,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3.6-flash",
-          "canon": "qwen3.6-flash"
-        },
-        {
-          "name": "Qwen 3.6 Flash · ≤256k 输入",
-          "cachedInput": null,
-          "input": 1.26,
-          "output": 7.55,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3.6-flash",
-          "canon": "qwen3.6-flash"
-        },
-        {
-          "name": "Qwen 3.6 Plus · >256k 输入",
-          "cachedInput": null,
-          "input": 8.72,
-          "output": 26.17,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3.6-plus",
-          "canon": "qwen3.6-plus"
-        },
-        {
-          "name": "Qwen 3.6 Plus · ≤256k 输入",
-          "cachedInput": null,
-          "input": 2.18,
-          "output": 13.09,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3.6-plus",
-          "canon": "qwen3.6-plus"
-        },
-        {
-          "name": "Qwen 3.7 Flash · >32k 输入",
-          "cachedInput": 0.13,
-          "input": 0.67,
-          "output": 2.68,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3.7-flash",
-          "canon": "qwen3.7-flash"
-        },
-        {
-          "name": "Qwen 3.7 Flash · ≤32k 输入",
-          "cachedInput": 0.04,
-          "input": 0.2,
-          "output": 0.87,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3.7-flash",
-          "canon": "qwen3.7-flash"
-        },
-        {
-          "name": "Qwen 3.7 Plus · >256k 输入",
-          "cachedInput": 1.29,
-          "input": 6.44,
-          "output": 25.77,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3.7-plus",
-          "canon": "qwen3.7-plus"
-        },
-        {
-          "name": "Qwen 3.7 Plus · ≤256k 输入",
-          "cachedInput": 0.43,
-          "input": 2.15,
-          "output": 8.59,
-          "kind": "usd",
-          "sourceKey": "qwen/qwen3.7-plus",
-          "canon": "qwen3.7-plus"
         },
         {
           "name": "Qwen 3.8 Max Prime",
@@ -1052,42 +1411,6 @@
           "kind": "usd",
           "sourceKey": "dashscope/qwen-coder",
           "canon": "qwen-coder"
-        },
-        {
-          "name": "Qwen Turbo",
-          "cachedInput": null,
-          "input": 0.34,
-          "output": 1.34,
-          "kind": "usd",
-          "sourceKey": "qwencloud/qwen-turbo",
-          "canon": "qwen-turbo"
-        },
-        {
-          "name": "Qwen.qwen3 Coder Next",
-          "cachedInput": null,
-          "input": 3.36,
-          "output": 8.05,
-          "kind": "usd",
-          "sourceKey": "qwen.qwen3-coder-next",
-          "canon": "qwen.qwen3-coder-next"
-        },
-        {
-          "name": "Qwen.qwen3 Next 80b A3b",
-          "cachedInput": null,
-          "input": 0.94,
-          "output": 8.05,
-          "kind": "usd",
-          "sourceKey": "qwen.qwen3-next-80b-a3b",
-          "canon": "qwen.qwen3-next-80b-a3b"
-        },
-        {
-          "name": "Qwen.qwen3 Vl 235b A22b",
-          "cachedInput": null,
-          "input": 3.56,
-          "output": 17.85,
-          "kind": "usd",
-          "sourceKey": "qwen.qwen3-vl-235b-a22b",
-          "canon": "qwen.qwen3-vl-235b-a22b"
         }
       ]
     },
@@ -1103,8 +1426,8 @@
           "input": 1,
           "output": 4,
           "kind": "cny",
-          "sourceKey": "minimax/MiniMax-M3.1-Flash",
-          "canon": "minimax-m3.1-flash",
+          "sourceKey": "minimaxm31flash",
+          "canon": "minimaxm31flash",
           "official": true
         },
         {
@@ -1113,8 +1436,8 @@
           "input": 5,
           "output": 20,
           "kind": "cny",
-          "sourceKey": "minimax/minimax-m4",
-          "canon": "minimax-m4",
+          "sourceKey": "minimaxm4",
+          "canon": "minimaxm4",
           "official": true
         },
         {

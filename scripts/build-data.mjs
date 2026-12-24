@@ -25,7 +25,8 @@ const FX_URL = 'https://open.er-api.com/v6/latest/USD';
 const M = 1_000_000;
 
 const OFFICIAL_PAGES = {
-  deepseek: 'https://api-docs.deepseek.com/quick_start/pricing',
+  deepseek: 'https://api-docs.deepseek.com/zh-cn/quick_start/pricing',
+  deepseekFallback: 'https://api-docs.deepseek.com/quick_start/pricing',
   zhipu: 'https://docs.bigmodel.cn/cn/guide/start/pricing',
   moonshot: 'https://platform.kimi.com/docs/pricing/chat',
   moonshotFallback: 'https://www.kimi.com/resources/model-api',
@@ -77,7 +78,7 @@ const VENDORS = [
     id: 'deepseek',
     name: 'DeepSeek',
     region: 'cn',
-    homepage: 'https://api-docs.deepseek.com/quick_start/pricing',
+    homepage: 'https://api-docs.deepseek.com/zh-cn/quick_start/pricing',
     litellmProviders: ['deepseek'],
     keyPrefixes: ['deepseek/', 'deepseek-'],
     openrouterPrefixes: ['deepseek/'],
@@ -106,7 +107,7 @@ const VENDORS = [
     region: 'cn',
     homepage: 'https://help.aliyun.com/zh/model-studio/model-pricing',
     litellmProviders: ['dashscope'],
-    keyPrefixes: ['dashscope/qwen', 'qwen/', 'qwen'],
+    keyPrefixes: ['dashscope/qwen', 'qwen/'],
     openrouterPrefixes: ['qwen/'],
   },
   {
@@ -167,7 +168,7 @@ function belongsToVendor(rawKey, vendor) {
     deepseek: /^deepseek-/,
     zhipu: /^glm-/,
     moonshot: /^kimi-/,
-    alibaba: /^qwen/,
+    alibaba: /^qwen([0-9]|-)/,
     minimax: /^minimax-/,
     xai: /^grok-/,
     openai: /^(gpt-|o1|o3|o4|chatgpt-)/,
@@ -180,6 +181,7 @@ function belongsToVendor(rawKey, vendor) {
 function isIgnoredKey(rawKey) {
   const kl = rawKey.toLowerCase();
   if (kl.startsWith('~') || kl.includes('-latest') || kl.endsWith('-latest')) return true;
+  if (kl.startsWith('qwen.')) return true;
   if (kl.includes(':0') || kl.includes(':batch') || kl.includes(':free') || kl.includes(':tee') || kl.includes(':exacto')) return true;
   if (kl.includes('beta') || kl.includes('gv2')) return true;
   if (kl.includes('gemma') || kl.includes('genie') || kl.includes('deep-research')) return true;
@@ -305,7 +307,49 @@ function litellmCacheCost(entry) {
   return null;
 }
 
+function tokenLabel(tokens) {
+  if (tokens >= 1_000_000 && tokens % 1_000_000 === 0) return `${tokens / 1_000_000}m`;
+  if (tokens >= 1000 && tokens % 1000 === 0) return `${tokens / 1000}k`;
+  return `${tokens}`;
+}
+
+function rangeLabel(minTokens, maxTokens, isLast) {
+  if (minTokens <= 0 && maxTokens != null) return `≤${tokenLabel(maxTokens)} 输入`;
+  if (isLast || maxTokens == null) return `>${tokenLabel(minTokens)} 输入`;
+  return `${tokenLabel(minTokens)}–${tokenLabel(maxTokens)} 输入`;
+}
+
+function extractTieredPricingRows(name, key, entry, fxRate) {
+  const tiers = [...entry.tiered_pricing]
+    .filter((t) => typeof t.input_cost_per_token === 'number' && typeof t.output_cost_per_token === 'number')
+    .sort((a, b) => (a.range?.[0] || 0) - (b.range?.[0] || 0));
+  if (!tiers.length) return [];
+  return tiers.map((tier, i) => {
+    const minTokens = tier.range?.[0] || 0;
+    const maxTokens = tier.range?.[1] ?? null;
+    const cache = typeof tier.cache_read_input_token_cost === 'number'
+      ? tier.cache_read_input_token_cost
+      : typeof tier.input_cost_per_token_cache_hit === 'number'
+      ? tier.input_cost_per_token_cache_hit
+      : null;
+    const label = tiers.length === 1 ? null : rangeLabel(minTokens, maxTokens, i === tiers.length - 1);
+    return {
+      name: label ? `${name} · ${label}` : name,
+      cachedInput: usd2cny(cache == null ? null : cache * M, fxRate),
+      input: usd2cny(tier.input_cost_per_token * M, fxRate),
+      output: usd2cny(tier.output_cost_per_token * M, fxRate),
+      kind: 'usd',
+      sourceKey: key,
+    };
+  });
+}
+
 function extractLiteLLMRows(name, key, entry, fxRate) {
+  if (Array.isArray(entry.tiered_pricing) && entry.tiered_pricing.length) {
+    const tiered = extractTieredPricingRows(name, key, entry, fxRate);
+    if (tiered.length) return tiered;
+  }
+  if (typeof entry.input_cost_per_token !== 'number' || typeof entry.output_cost_per_token !== 'number') return [];
   const baseIn = entry.input_cost_per_token * M;
   const baseOut = entry.output_cost_per_token * M;
   const cacheCost = litellmCacheCost(entry);
@@ -363,28 +407,34 @@ function extractOpenRouterRows(name, model, fxRate) {
   const baseOut = completion * M;
   const baseCache = p.input_cache_read != null ? parseFloat(p.input_cache_read) * M : null;
 
-  if (Array.isArray(p.overrides) && p.overrides.length > 0 && p.overrides[0].min_prompt_tokens) {
-    const ov = p.overrides[0];
-    const minTokens = ov.min_prompt_tokens;
-    const tierLabel = minTokens >= 1000 ? `${Math.round(minTokens / 1000)}k` : `${minTokens}`;
-    return [
-      {
-        name: `${name} · ≤${tierLabel} 输入`,
-        cachedInput: usd2cny(baseCache, fxRate),
-        input: usd2cny(baseIn, fxRate),
-        output: usd2cny(baseOut, fxRate),
-        kind: 'usd',
-        sourceKey: model.id,
-      },
-      {
-        name: `${name} · >${tierLabel} 输入`,
+  const overrides = (Array.isArray(p.overrides) ? p.overrides : [])
+    .filter((ov) => ov && ov.min_prompt_tokens && parseFloat(ov.prompt) > 0 && parseFloat(ov.completion) > 0)
+    .sort((a, b) => a.min_prompt_tokens - b.min_prompt_tokens);
+
+  if (overrides.length) {
+    const rows = [{
+      name: `${name} · ≤${tokenLabel(overrides[0].min_prompt_tokens)} 输入`,
+      cachedInput: usd2cny(baseCache, fxRate),
+      input: usd2cny(baseIn, fxRate),
+      output: usd2cny(baseOut, fxRate),
+      kind: 'usd',
+      sourceKey: model.id,
+    }];
+    overrides.forEach((ov, i) => {
+      const next = overrides[i + 1];
+      const label = next
+        ? `${tokenLabel(ov.min_prompt_tokens)}–${tokenLabel(next.min_prompt_tokens)} 输入`
+        : `>${tokenLabel(ov.min_prompt_tokens)} 输入`;
+      rows.push({
+        name: `${name} · ${label}`,
         cachedInput: usd2cny(ov.input_cache_read != null ? parseFloat(ov.input_cache_read) * M : null, fxRate),
         input: usd2cny(parseFloat(ov.prompt) * M, fxRate),
         output: usd2cny(parseFloat(ov.completion) * M, fxRate),
         kind: 'usd',
         sourceKey: model.id,
-      },
-    ];
+      });
+    });
+    return rows;
   }
 
   return [{
@@ -399,47 +449,50 @@ function extractOpenRouterRows(name, model, fxRate) {
 
 function parseDeepSeekOfficial(html, fxRate) {
   const text = htmlToText(html);
-  const header = text.match(/MODEL\s+(.+?)\s+BASE URL/i);
+  const header = text.match(/(?:MODEL|模型)\s+(.+?)\s+BASE URL/i);
   if (!header) throw new Error('未找到 DeepSeek 模型表头');
   const modelIds = [...header[1].matchAll(/deepseek-[a-z0-9.-]+/gi)].map((m) => m[0].toLowerCase());
   if (!modelIds.length) throw new Error('未解析到 DeepSeek 模型名');
 
-  const grab = (label) => {
-    const re = new RegExp(`${label}\\s+OFF-PEAK\\s+((?:\\$[0-9.]+\\s*){${modelIds.length}})PEAK\\s+((?:\\$[0-9.]+\\s*){${modelIds.length}})`, 'i');
+  const cny = /空闲时段|高峰时段/.test(text);
+  const money = cny ? '[0-9.]+元' : '\\$[0-9.]+';
+  const grab = (label, offWord, peakWord) => {
+    const re = new RegExp(`${label}\\s+${offWord}\\s+((?:${money}\\s*){${modelIds.length}})${peakWord}\\s+((?:${money}\\s*){${modelIds.length}})`, 'i');
     const m = text.match(re);
     if (!m) throw new Error(`未解析到 DeepSeek ${label}`);
-    const nums = (s) => [...s.matchAll(/\$([0-9.]+)/g)].map((x) => parseFloat(x[1]));
+    const nums = (s) => [...s.matchAll(/[0-9.]+/g)].map((x) => parseFloat(x[0]));
     return { offpeak: nums(m[1]), peak: nums(m[2]) };
   };
 
-  const cache = grab('1M INPUT TOKENS \\(CACHE HIT\\)');
-  const input = grab('1M INPUT TOKENS \\(CACHE MISS\\)');
-  const output = (() => {
-    const re = new RegExp(`1M OUTPUT TOKENS\\s+OFF-PEAK\\s+((?:\\$[0-9.]+\\s*){${modelIds.length}})PEAK\\s+((?:\\$[0-9.]+\\s*){${modelIds.length}})`, 'i');
-    const m = text.match(re);
-    if (!m) throw new Error('未解析到 DeepSeek 输出价格');
-    const nums = (s) => [...s.matchAll(/\$([0-9.]+)/g)].map((x) => parseFloat(x[1]));
-    return { offpeak: nums(m[1]), peak: nums(m[2]) };
-  })();
+  const cache = cny
+    ? grab('百万tokens输入\\s*（缓存命中）', '空闲时段', '高峰时段')
+    : grab('1M INPUT TOKENS \\(CACHE HIT\\)', 'OFF-PEAK', 'PEAK');
+  const input = cny
+    ? grab('百万tokens输入\\s*（缓存未命中）', '空闲时段', '高峰时段')
+    : grab('1M INPUT TOKENS \\(CACHE MISS\\)', 'OFF-PEAK', 'PEAK');
+  const output = cny
+    ? grab('百万tokens输出', '空闲时段', '高峰时段')
+    : grab('1M OUTPUT TOKENS', 'OFF-PEAK', 'PEAK');
 
+  const toBoard = (n) => (cny ? round2(n) : usd2cny(n, fxRate));
   const rows = [];
   modelIds.forEach((id, i) => {
     const name = formatModelName(id, 'deepseek');
     rows.push({
       name: `${name} · 低峰`,
       kind: 'offpeak',
-      cachedInput: usd2cny(cache.offpeak[i], fxRate),
-      input: usd2cny(input.offpeak[i], fxRate),
-      output: usd2cny(output.offpeak[i], fxRate),
+      cachedInput: toBoard(cache.offpeak[i]),
+      input: toBoard(input.offpeak[i]),
+      output: toBoard(output.offpeak[i]),
       sourceKey: id,
       official: true,
     });
     rows.push({
       name: `${name} · 高峰`,
       kind: 'peak',
-      cachedInput: usd2cny(cache.peak[i], fxRate),
-      input: usd2cny(input.peak[i], fxRate),
-      output: usd2cny(output.peak[i], fxRate),
+      cachedInput: toBoard(cache.peak[i]),
+      input: toBoard(input.peak[i]),
+      output: toBoard(output.peak[i]),
       sourceKey: id,
       official: true,
     });
@@ -447,30 +500,59 @@ function parseDeepSeekOfficial(html, fxRate) {
   return rows;
 }
 
+function parsePriceCell(value) {
+  if (value == null) return null;
+  if (value === '免费') return 0;
+  if (value === '不支持' || value === '限时免费') return null;
+  const n = parseFloat(value);
+  return Number.isFinite(n) ? n : null;
+}
+
+function zhipuTierLabel(segment) {
+  const input = segment.match(/输入(?:长度)?\s*(\[[^\])]+[)\]]|≥\s*[0-9]+K)/);
+  const output = segment.match(/输出\s*(\[[^\])]+[)\]]|≥\s*[0-9.]+K)/);
+  const parts = [];
+  if (input) {
+    const raw = input[1].replace(/\s+/g, '');
+    if (raw.startsWith('[0,')) parts.push(`<${raw.match(/([0-9]+K)/)[1].toLowerCase()} 输入`);
+    else if (raw.startsWith('≥')) parts.push(`≥${raw.replace('≥', '').toLowerCase()} 输入`);
+    else parts.push(`${raw} 输入`);
+  }
+  if (output) {
+    const raw = output[1].replace(/\s+/g, '');
+    if (raw.startsWith('[0,')) parts.push(`输出<${raw.match(/([0-9.]+K)/)[1].toLowerCase()}`);
+    else if (raw.startsWith('≥')) parts.push(`输出≥${raw.replace('≥', '').toLowerCase()}`);
+  }
+  return parts.join(' · ') || null;
+}
+
 function parseZhipuOfficial(html) {
   const text = htmlToText(html);
   const catalog = new Map();
-  const re = /(GLM-[A-Za-z0-9.-]+)(?:\s+(?:1M|200K|128K|64K|32K|16K|8K|4K|—|-|输入长度|输入)\s*(?:\[[^\]]+\]|≥\s*32K|\[0,\s*32K\)|\[32K[^\]]*\])?)?\s+([0-9.]+)\s+([0-9.]+)\s+(?:限时免费|[0-9.]+|不支持)\s+([0-9.]+|不支持)/g;
+  const re = /(GLM-[A-Za-z0-9.-]+)([^G]*?)(免费|[0-9.]+)\s+(免费|[0-9.]+)\s+(?:限时免费|[0-9.]+|不支持)\s+(免费|[0-9.]+|不支持)/g;
   let m;
   while ((m = re.exec(text))) {
     const rawName = m[1];
     if (/ocr|image|tts|asr|voice|realtime|embedding|rerank|assistant|z1/i.test(rawName)) continue;
-    const input = parseFloat(m[2]);
-    const output = parseFloat(m[3]);
-    const cached = m[4] === '不支持' ? null : parseFloat(m[4]);
-    if (!(input > 0) || !(output > 0)) continue;
+    const input = parsePriceCell(m[3]);
+    const output = parsePriceCell(m[4]);
+    const cached = parsePriceCell(m[5]);
+    if (input == null || output == null || input < 0 || output < 0) continue;
     const id = normId(rawName);
+    const label = zhipuTierLabel(m[2] || '');
     if (!catalog.has(id)) {
       catalog.set(id, {
         id,
         name: formatModelName(rawName, 'zhipu'),
-        cachedInput: cached,
-        input,
-        output,
         kind: 'cny',
         official: true,
+        tiers: [],
       });
     }
+    const entry = catalog.get(id);
+    const tierKey = label || '';
+    if (entry.tiers.some((t) => (t.label || '') === tierKey)) continue;
+    entry.tiers.push({ label, cachedInput: cached, input, output });
   }
   if (!catalog.size) throw new Error('未解析到智谱官方价格');
   return catalog;
@@ -520,25 +602,51 @@ function parseAlibabaOfficial(html) {
   let section = text.slice(start, start + 60000);
   section = section.replace(/当前能力等同于\s+[a-z0-9._-]+/gi, ' ');
   const catalog = new Map();
-  const re = /(qwen[a-z0-9._-]+)(?:(?!qwen[a-z0-9._-]+).){0,180}?([0-9.]+)\s*元\s+([0-9.]+)\s*元/gi;
-  let m;
-  while ((m = re.exec(section))) {
-    const raw = m[1].toLowerCase();
+  const idRe = /qwen[a-z0-9._-]+/gi;
+  const hits = [...section.matchAll(idRe)];
+  for (let i = 0; i < hits.length; i++) {
+    const raw = hits[i][0].toLowerCase();
     if (/preview|latest/.test(raw) || /-\d{4}/.test(raw) || /-\d{2}-\d{2}$/.test(raw)) continue;
     if (/tts|asr|ocr|audio|realtime|omni|(^|-)mt(-|$)|doc-|research|speech/.test(raw)) continue;
     const id = normId(raw);
     if (catalog.has(id)) continue;
-    const input = parseFloat(m[2]);
-    const output = parseFloat(m[3]);
-    if (!(input > 0) || !(output > 0)) continue;
+    const from = hits[i].index + hits[i][0].length;
+    const to = i + 1 < hits.length ? hits[i + 1].index : Math.min(section.length, from + 500);
+    const segment = section.slice(from, to);
+    const tiers = [];
+    const tierRe = /(0<Token≤[0-9]+[KM]|[0-9]+[KM]<Token≤[0-9]+[KM])\s+(?:原价\s+)?([0-9.]+)\s*元(?:\s*（[^）]*）)?\s+(?:原价\s+)?([0-9.]+)\s*元/gi;
+    let tm;
+    while ((tm = tierRe.exec(segment))) {
+      const bound = tm[1];
+      const input = parseFloat(tm[2]);
+      const output = parseFloat(tm[3]);
+      if (!(input > 0) || !(output > 0)) continue;
+      let label = null;
+      const first = bound.match(/^0<Token≤([0-9]+)([KM])$/i);
+      const mid = bound.match(/^([0-9]+)([KM])<Token≤([0-9]+)([KM])$/i);
+      if (first) label = `≤${first[1]}${first[2].toLowerCase()} 输入`;
+      else if (mid) {
+        const upper = `${mid[3]}${mid[4].toLowerCase()}`;
+        label = upper === '1m' ? `>${mid[1]}${mid[2].toLowerCase()} 输入` : `${mid[1]}${mid[2].toLowerCase()}–${upper} 输入`;
+      }
+      if (tiers.some((t) => t.label === label)) continue;
+      tiers.push({ label, cachedInput: null, input, output });
+    }
+    if (!tiers.length) {
+      const flat = segment.match(/(?:原价\s+)?([0-9.]+)\s*元(?:\s*（[^）]*）)?\s+(?:原价\s+)?([0-9.]+)\s*元/);
+      if (!flat) continue;
+      const input = parseFloat(flat[1]);
+      const output = parseFloat(flat[2]);
+      if (!(input > 0) || !(output > 0)) continue;
+      tiers.push({ label: null, cachedInput: null, input, output });
+    }
+    if (tiers.length === 1) tiers[0].label = null;
     catalog.set(id, {
       id,
       name: formatModelName(raw, 'alibaba'),
-      cachedInput: null,
-      input,
-      output,
       kind: 'cny',
       official: true,
+      tiers,
     });
   }
   if (!catalog.size) throw new Error('未解析到通义官方价格');
@@ -574,8 +682,12 @@ function collectVendorModels(vendor, litellm, orModels, fxRate, warnings) {
 
   for (const [key, entry] of Object.entries(litellm)) {
     if (!entry || typeof entry !== 'object') continue;
-    if (typeof entry.input_cost_per_token !== 'number' || typeof entry.output_cost_per_token !== 'number') continue;
-    if (entry.input_cost_per_token <= 0 || entry.output_cost_per_token <= 0) continue;
+    const hasFlat = typeof entry.input_cost_per_token === 'number' && typeof entry.output_cost_per_token === 'number';
+    const hasTiered = Array.isArray(entry.tiered_pricing) && entry.tiered_pricing.some(
+      (t) => typeof t?.input_cost_per_token === 'number' && typeof t?.output_cost_per_token === 'number'
+    );
+    if (!hasFlat && !hasTiered) continue;
+    if (hasFlat && (entry.input_cost_per_token <= 0 || entry.output_cost_per_token <= 0) && !hasTiered) continue;
     if (entry.mode && entry.mode !== 'chat') continue;
     if (entry.deprecation_date && new Date(entry.deprecation_date) < new Date()) continue;
     if (isIgnoredKey(key)) continue;
@@ -629,41 +741,44 @@ function collectVendorModels(vendor, litellm, orModels, fxRate, warnings) {
   return rows;
 }
 
+function officialDisplayRows(official) {
+  const tiers = official.tiers?.length
+    ? official.tiers
+    : [{ label: null, cachedInput: official.cachedInput ?? null, input: official.input, output: official.output }];
+  return tiers.map((tier) => ({
+    name: tier.label ? `${official.name} · ${tier.label}` : official.name,
+    cachedInput: tier.cachedInput ?? null,
+    input: tier.input,
+    output: tier.output,
+    kind: official.kind || 'cny',
+    sourceKey: official.id,
+    canon: official.id,
+    official: true,
+  }));
+}
+
 function overlayOfficialCny(vendor, rows, catalog) {
   if (!catalog || !catalog.size) return rows;
   const used = new Set();
-  const next = rows.map((row) => {
-    const id = normId(row.canon || row.name);
-    const official = catalog.get(id) || catalog.get(normId(row.name));
-    if (!official) return row;
-    used.add(official.id);
-    if (row.name.includes(' · ')) {
-      return row;
+  const next = [];
+  const seenCanon = new Set();
+  for (const row of rows) {
+    const id = normId(row.canon || row.name.split(' · ')[0]);
+    const official = catalog.get(id) || catalog.get(normId(row.name.split(' · ')[0]));
+    if (!official) {
+      next.push(row);
+      continue;
     }
-    return {
-      ...row,
-      name: official.name,
-      cachedInput: official.cachedInput ?? row.cachedInput,
-      input: official.input,
-      output: official.output,
-      kind: 'cny',
-      official: true,
-    };
-  });
+    if (seenCanon.has(official.id)) continue;
+    seenCanon.add(official.id);
+    used.add(official.id);
+    next.push(...officialDisplayRows(official));
+  }
 
   for (const official of catalog.values()) {
     if (used.has(official.id)) continue;
     if (/tts|asr|ocr|audio|realtime|omni| mt|doc |research|speech|latest/i.test(official.name)) continue;
-    next.push({
-      name: official.name,
-      cachedInput: official.cachedInput,
-      input: official.input,
-      output: official.output,
-      kind: 'cny',
-      sourceKey: official.id,
-      canon: official.id,
-      official: true,
-    });
+    next.push(...officialDisplayRows(official));
   }
   return next;
 }
@@ -688,7 +803,7 @@ function sortModels(models) {
 async function loadOfficialCatalogs(fxRate, warnings) {
   const catalogs = {};
   const jobs = [
-    ['deepseek', [OFFICIAL_PAGES.deepseek], (html) => parseDeepSeekOfficial(html, fxRate)],
+    ['deepseek', [OFFICIAL_PAGES.deepseek, OFFICIAL_PAGES.deepseekFallback], (html) => parseDeepSeekOfficial(html, fxRate)],
     ['zhipu', [OFFICIAL_PAGES.zhipu], parseZhipuOfficial],
     ['moonshot', [OFFICIAL_PAGES.moonshot, OFFICIAL_PAGES.moonshotFallback], parseKimiOfficial],
     ['alibaba', [OFFICIAL_PAGES.alibaba], parseAlibabaOfficial],
