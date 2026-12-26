@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:21:39.838Z",
+  "updatedAt": "2026-12-26T17:46:41.547Z",
   "fx": {
     "rate": 6.688591,
     "updatedAt": "Sat, 26 Dec 2026 00:02:31 +0000"
@@ -1378,8 +1378,8 @@
         },
         {
           "name": "Qwen 3.30b A3b Instruct",
-          "cachedInput": 0.67,
-          "input": 0.67,
+          "cachedInput": null,
+          "input": 0.6,
           "output": 2.01,
           "kind": "usd",
           "sourceKey": "qwen/qwen3-30b-a3b-instruct-2507",
