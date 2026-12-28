@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:07:04.465Z",
+  "updatedAt": "2026-12-28T22:48:45.369Z",
   "fx": {
     "rate": 6.685703,
     "updatedAt": "Mon, 28 Dec 2026 00:02:31 +0000"
@@ -1253,8 +1253,8 @@
         {
           "name": "Qwen 3 Coder 30b A3b Instruct",
           "cachedInput": null,
-          "input": 1,
-          "output": 4.01,
+          "input": 0.47,
+          "output": 1.87,
           "kind": "usd",
           "sourceKey": "qwen/qwen3-coder-30b-a3b-instruct",
           "canon": "qwen3-coder-30b-a3b-instruct"
@@ -2633,24 +2633,6 @@
           "kind": "usd",
           "sourceKey": "gemini/gemini-2.5-flash-lite",
           "canon": "gemini-2.5-flash-lite"
-        },
-        {
-          "name": "Gemini 2.5 Pro Preview · >200k 输入",
-          "cachedInput": 1.67,
-          "input": 16.71,
-          "output": 100.29,
-          "kind": "usd",
-          "sourceKey": "google/gemini-2.5-pro-preview",
-          "canon": "gemini-2.5-pro-preview"
-        },
-        {
-          "name": "Gemini 2.5 Pro Preview · ≤200k 输入",
-          "cachedInput": 0.84,
-          "input": 8.36,
-          "output": 66.86,
-          "kind": "usd",
-          "sourceKey": "google/gemini-2.5-pro-preview",
-          "canon": "gemini-2.5-pro-preview"
         },
         {
           "name": "Gemini 3 Flash Preview",
