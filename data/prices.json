@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T22:48:45.369Z",
+  "updatedAt": "2026-12-29T07:29:54.422Z",
   "fx": {
-    "rate": 6.685703,
-    "updatedAt": "Mon, 28 Dec 2026 00:02:31 +0000"
+    "rate": 6.691605,
+    "updatedAt": "Tue, 29 Dec 2026 00:02:31 +0000"
   },
   "unit": "CNY / 1M tokens",
   "sources": [
@@ -80,7 +80,7 @@
           "name": "DeepSeek R1",
           "cachedInput": 0.94,
           "input": 3.68,
-          "output": 14.64,
+          "output": 14.65,
           "kind": "usd",
           "sourceKey": "deepseek/deepseek-r1",
           "canon": "deepseek-r1"
@@ -88,8 +88,8 @@
         {
           "name": "DeepSeek R1.0528",
           "cachedInput": 2.34,
-          "input": 3.34,
-          "output": 14.37,
+          "input": 3.35,
+          "output": 14.39,
           "kind": "usd",
           "sourceKey": "deepseek/deepseek-r1-0528",
           "canon": "deepseek-r1.0528"
@@ -98,7 +98,7 @@
           "name": "DeepSeek V3",
           "cachedInput": 0.47,
           "input": 1.81,
-          "output": 7.35,
+          "output": 7.36,
           "kind": "usd",
           "sourceKey": "deepseek/deepseek-v3",
           "canon": "deepseek-v3"
@@ -116,7 +116,7 @@
           "name": "DeepSeek V3.2",
           "cachedInput": 0.19,
           "input": 1.87,
-          "output": 2.67,
+          "output": 2.68,
           "kind": "usd",
           "sourceKey": "deepseek/deepseek-v3.2",
           "canon": "deepseek-v3.2"
@@ -532,7 +532,7 @@
           "name": "GLM-4.5",
           "cachedInput": null,
           "input": 4.01,
-          "output": 14.71,
+          "output": 14.72,
           "kind": "usd",
           "sourceKey": "zai/glm-4.5",
           "canon": "glm-4.5"
@@ -540,8 +540,8 @@
         {
           "name": "GLM-4.5 Airx",
           "cachedInput": null,
-          "input": 7.35,
-          "output": 30.09,
+          "input": 7.36,
+          "output": 30.11,
           "kind": "usd",
           "sourceKey": "zai/glm-4.5-airx",
           "canon": "glm-4.5-airx"
@@ -549,8 +549,8 @@
         {
           "name": "GLM-4.5 X",
           "cachedInput": null,
-          "input": 14.71,
-          "output": 59.5,
+          "input": 14.72,
+          "output": 59.56,
           "kind": "usd",
           "sourceKey": "zai/glm-4.5-x",
           "canon": "glm-4.5-x"
@@ -559,7 +559,7 @@
           "name": "GLM-4.6",
           "cachedInput": 0.74,
           "input": 4.01,
-          "output": 14.71,
+          "output": 14.72,
           "kind": "usd",
           "sourceKey": "zai/glm-4.6",
           "canon": "glm-4.6"
@@ -576,8 +576,8 @@
         {
           "name": "GLM-5 Code",
           "cachedInput": 2.01,
-          "input": 8.02,
-          "output": 33.43,
+          "input": 8.03,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "zai/glm-5-code",
           "canon": "glm-5-code"
@@ -585,8 +585,8 @@
         {
           "name": "GLM-5.3 Prime",
           "cachedInput": 2.25,
-          "input": 11.23,
-          "output": 35.3,
+          "input": 11.24,
+          "output": 35.33,
           "kind": "usd",
           "sourceKey": "z-ai/glm-5.3-prime",
           "canon": "glm-5.3-prime"
@@ -643,7 +643,7 @@
           "name": "Kimi K2.5",
           "cachedInput": 0.67,
           "input": 4.01,
-          "output": 20.06,
+          "output": 20.07,
           "kind": "usd",
           "sourceKey": "moonshotai/kimi-k2.5",
           "canon": "kimi-k2.5"
@@ -651,8 +651,8 @@
         {
           "name": "Kimi K2.6",
           "cachedInput": 1.07,
-          "input": 6.35,
-          "output": 26.74,
+          "input": 6.36,
+          "output": 26.77,
           "kind": "usd",
           "sourceKey": "moonshot/kimi-k2.6",
           "canon": "kimi-k2.6"
@@ -660,8 +660,8 @@
         {
           "name": "Kimi K2.7 Code",
           "cachedInput": 1.27,
-          "input": 6.35,
-          "output": 26.74,
+          "input": 6.36,
+          "output": 26.77,
           "kind": "usd",
           "sourceKey": "moonshot/kimi-k2.7-code",
           "canon": "kimi-k2.7-code"
@@ -1217,7 +1217,7 @@
         {
           "name": "Qwen 2.5 Coder 32b Instruct",
           "cachedInput": null,
-          "input": 4.41,
+          "input": 4.42,
           "output": 6.69,
           "kind": "usd",
           "sourceKey": "qwen/qwen-2.5-coder-32b-instruct",
@@ -1225,7 +1225,7 @@
         },
         {
           "name": "Qwen 2.5 Vl 72b Instruct",
-          "cachedInput": 2.67,
+          "cachedInput": 2.68,
           "input": 5.35,
           "output": 6.69,
           "kind": "usd",
@@ -1236,7 +1236,7 @@
           "name": "Qwen 2.5.72b Instruct",
           "cachedInput": null,
           "input": 2.41,
-          "output": 2.67,
+          "output": 2.68,
           "kind": "usd",
           "sourceKey": "qwen/qwen-2.5-72b-instruct",
           "canon": "qwen-2.5-72b-instruct"
@@ -1272,7 +1272,7 @@
           "name": "Qwen 3 Next 80b A3b Instruct",
           "cachedInput": null,
           "input": 0.6,
-          "output": 7.35,
+          "output": 7.36,
           "kind": "usd",
           "sourceKey": "qwen/qwen3-next-80b-a3b-instruct",
           "canon": "qwen3-next-80b-a3b-instruct"
@@ -1281,7 +1281,7 @@
           "name": "Qwen 3 Vl 8b Instruct",
           "cachedInput": 0.8,
           "input": 1.67,
-          "output": 5.01,
+          "output": 5.02,
           "kind": "usd",
           "sourceKey": "qwen/qwen3-vl-8b-instruct",
           "canon": "qwen3-vl-8b-instruct"
@@ -1298,8 +1298,8 @@
         {
           "name": "Qwen 3 Vl 235b A22b Instruct",
           "cachedInput": 0.67,
-          "input": 1.4,
-          "output": 12.7,
+          "input": 1.41,
+          "output": 12.71,
           "kind": "usd",
           "sourceKey": "qwen/qwen3-vl-235b-a22b-instruct",
           "canon": "qwen3-vl-235b-a22b-instruct"
@@ -1317,7 +1317,7 @@
           "name": "Qwen 3.5 Plus 02.15 · >256k 输入",
           "cachedInput": null,
           "input": 2.17,
-          "output": 13.04,
+          "output": 13.05,
           "kind": "usd",
           "sourceKey": "qwen/qwen3.5-plus-02-15",
           "canon": "qwen3.5-plus-02.15"
@@ -1326,7 +1326,7 @@
           "name": "Qwen 3.5 Plus 02.15 · ≤256k 输入",
           "cachedInput": null,
           "input": 1.74,
-          "output": 10.43,
+          "output": 10.44,
           "kind": "usd",
           "sourceKey": "qwen/qwen3.5-plus-02-15",
           "canon": "qwen3.5-plus-02.15"
@@ -1342,9 +1342,9 @@
         },
         {
           "name": "Qwen 3.8 Max Prime",
-          "cachedInput": 3.34,
-          "input": 26.74,
-          "output": 80.23,
+          "cachedInput": 3.35,
+          "input": 26.77,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "qwen/qwen3.8-max-prime",
           "canon": "qwen3.8-max-prime"
@@ -1353,7 +1353,7 @@
           "name": "Qwen 3.8 Omni Flash",
           "cachedInput": 0.11,
           "input": 1,
-          "output": 3.14,
+          "output": 3.15,
           "kind": "usd",
           "sourceKey": "dashscope/qwen3.8-omni-flash",
           "canon": "qwen3.8-omni-flash"
@@ -1362,7 +1362,7 @@
           "name": "Qwen 3.14b",
           "cachedInput": null,
           "input": 0.8,
-          "output": 1.6,
+          "output": 1.61,
           "kind": "usd",
           "sourceKey": "qwen/qwen3-14b",
           "canon": "qwen3-14b"
@@ -1371,7 +1371,7 @@
           "name": "Qwen 3.30b A3b",
           "cachedInput": null,
           "input": 0.8,
-          "output": 3.34,
+          "output": 3.35,
           "kind": "usd",
           "sourceKey": "qwen/qwen3-30b-a3b",
           "canon": "qwen3-30b-a3b"
@@ -1388,7 +1388,7 @@
         {
           "name": "Qwen 3.32b",
           "cachedInput": null,
-          "input": 0.53,
+          "input": 0.54,
           "output": 1.87,
           "kind": "usd",
           "sourceKey": "qwen/qwen3-32b",
@@ -1396,9 +1396,9 @@
         },
         {
           "name": "Qwen 3.235b A22b",
-          "cachedInput": 0.33,
-          "input": 0.94,
-          "output": 5.35,
+          "cachedInput": null,
+          "input": 0.6,
+          "output": 3.68,
           "kind": "usd",
           "sourceKey": "qwen/qwen3-235b-a22b-2507",
           "canon": "qwen3-235b-a22b"
@@ -1407,7 +1407,7 @@
           "name": "Qwen Coder",
           "cachedInput": null,
           "input": 2.01,
-          "output": 10.03,
+          "output": 10.04,
           "kind": "usd",
           "sourceKey": "dashscope/qwen-coder",
           "canon": "qwen-coder"
@@ -1454,7 +1454,7 @@
           "name": "MiniMax M2",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 8.02,
+          "output": 8.03,
           "kind": "usd",
           "sourceKey": "minimax/MiniMax-M2",
           "canon": "minimax-m2"
@@ -1463,7 +1463,7 @@
           "name": "MiniMax M2.1",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 8.02,
+          "output": 8.03,
           "kind": "usd",
           "sourceKey": "minimax/MiniMax-M2.1",
           "canon": "minimax-m2.1"
@@ -1472,7 +1472,7 @@
           "name": "MiniMax M2.1 Lightning",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 16.05,
+          "output": 16.06,
           "kind": "usd",
           "sourceKey": "minimax/MiniMax-M2.1-lightning",
           "canon": "minimax-m2.1-lightning"
@@ -1481,7 +1481,7 @@
           "name": "MiniMax M2.5",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 8.02,
+          "output": 8.03,
           "kind": "usd",
           "sourceKey": "minimax/MiniMax-M2.5",
           "canon": "minimax-m2.5"
@@ -1490,7 +1490,7 @@
           "name": "MiniMax M2.5 Lightning",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 16.05,
+          "output": 16.06,
           "kind": "usd",
           "sourceKey": "minimax/MiniMax-M2.5-lightning",
           "canon": "minimax-m2.5-lightning"
@@ -1499,7 +1499,7 @@
           "name": "MiniMax M2.7",
           "cachedInput": null,
           "input": 4.01,
-          "output": 12.03,
+          "output": 12.04,
           "kind": "usd",
           "sourceKey": "minimax/minimax-m2.7",
           "canon": "minimax-m2.7"
@@ -1508,7 +1508,7 @@
           "name": "MiniMax M3 · >512k 输入",
           "cachedInput": 0.8,
           "input": 4.01,
-          "output": 16.05,
+          "output": 16.06,
           "kind": "usd",
           "sourceKey": "minimax/MiniMax-M3",
           "canon": "minimax-m3"
@@ -1517,7 +1517,7 @@
           "name": "MiniMax M3 · ≤512k 输入",
           "cachedInput": 0.4,
           "input": 2.01,
-          "output": 8.02,
+          "output": 8.03,
           "kind": "usd",
           "sourceKey": "minimax/MiniMax-M3",
           "canon": "minimax-m3"
@@ -1532,9 +1532,9 @@
       "models": [
         {
           "name": "Grok 4.3 · >200k 输入",
-          "cachedInput": 2.67,
-          "input": 16.71,
-          "output": 33.43,
+          "cachedInput": 2.68,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.3",
           "canon": "grok-4.3"
@@ -1543,7 +1543,7 @@
           "name": "Grok 4.3 · ≤200k 输入",
           "cachedInput": 1.34,
           "input": 8.36,
-          "output": 16.71,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.3",
           "canon": "grok-4.3"
@@ -1551,8 +1551,8 @@
         {
           "name": "Grok 4.5 · >200k 输入",
           "cachedInput": 4.01,
-          "input": 26.74,
-          "output": 80.23,
+          "input": 26.77,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "xai/grok-4.5",
           "canon": "grok-4.5"
@@ -1560,8 +1560,8 @@
         {
           "name": "Grok 4.5 · ≤200k 输入",
           "cachedInput": 2.01,
-          "input": 13.37,
-          "output": 40.11,
+          "input": 13.38,
+          "output": 40.15,
           "kind": "usd",
           "sourceKey": "xai/grok-4.5",
           "canon": "grok-4.5"
@@ -1569,17 +1569,17 @@
         {
           "name": "Grok 4.6 · >200k 输入",
           "cachedInput": 6.69,
-          "input": 26.74,
-          "output": 80.23,
+          "input": 26.77,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "xai/grok-4.6",
           "canon": "grok-4.6"
         },
         {
           "name": "Grok 4.6 · ≤200k 输入",
-          "cachedInput": 3.34,
-          "input": 13.37,
-          "output": 40.11,
+          "cachedInput": 3.35,
+          "input": 13.38,
+          "output": 40.15,
           "kind": "usd",
           "sourceKey": "xai/grok-4.6",
           "canon": "grok-4.6"
@@ -1587,26 +1587,26 @@
         {
           "name": "Grok 4.7 · >200k 输入",
           "cachedInput": 6.69,
-          "input": 26.74,
-          "output": 80.23,
+          "input": 26.77,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "xai/grok-4.7",
           "canon": "grok-4.7"
         },
         {
           "name": "Grok 4.7 · ≤200k 输入",
-          "cachedInput": 3.34,
-          "input": 13.37,
-          "output": 40.11,
+          "cachedInput": 3.35,
+          "input": 13.38,
+          "output": 40.15,
           "kind": "usd",
           "sourceKey": "xai/grok-4.7",
           "canon": "grok-4.7"
         },
         {
           "name": "Grok 4.20 · >200k 输入",
-          "cachedInput": 2.67,
-          "input": 16.71,
-          "output": 33.43,
+          "cachedInput": 2.68,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20",
           "canon": "grok-4.20"
@@ -1615,16 +1615,16 @@
           "name": "Grok 4.20 · ≤200k 输入",
           "cachedInput": 1.34,
           "input": 8.36,
-          "output": 16.71,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20",
           "canon": "grok-4.20"
         },
         {
           "name": "Grok 4.20 Multi Agent · >200k 输入",
-          "cachedInput": 2.67,
-          "input": 16.71,
-          "output": 33.43,
+          "cachedInput": 2.68,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "x-ai/grok-4.20-multi-agent",
           "canon": "grok-4.20-multi-agent"
@@ -1633,16 +1633,16 @@
           "name": "Grok 4.20 Multi Agent · ≤200k 输入",
           "cachedInput": 1.34,
           "input": 8.36,
-          "output": 16.71,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "x-ai/grok-4.20-multi-agent",
           "canon": "grok-4.20-multi-agent"
         },
         {
           "name": "Grok 4.20 Non Reasoning · >200k 输入",
-          "cachedInput": 2.67,
-          "input": 16.71,
-          "output": 33.43,
+          "cachedInput": 2.68,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-non-reasoning",
           "canon": "grok-4.20-non-reasoning"
@@ -1651,16 +1651,16 @@
           "name": "Grok 4.20 Non Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
           "input": 8.36,
-          "output": 16.71,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-non-reasoning",
           "canon": "grok-4.20-non-reasoning"
         },
         {
           "name": "Grok 4.20 Reasoning · >200k 输入",
-          "cachedInput": 2.67,
-          "input": 16.71,
-          "output": 33.43,
+          "cachedInput": 2.68,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-reasoning",
           "canon": "grok-4.20-reasoning"
@@ -1669,16 +1669,16 @@
           "name": "Grok 4.20 Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
           "input": 8.36,
-          "output": 16.71,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-reasoning",
           "canon": "grok-4.20-reasoning"
         },
         {
           "name": "Grok 4.20.0309 · >200k 输入",
-          "cachedInput": 2.67,
-          "input": 16.71,
-          "output": 33.43,
+          "cachedInput": 2.68,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309",
           "canon": "grok-4.20.0309"
@@ -1687,16 +1687,16 @@
           "name": "Grok 4.20.0309 · ≤200k 输入",
           "cachedInput": 1.34,
           "input": 8.36,
-          "output": 16.71,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309",
           "canon": "grok-4.20.0309"
         },
         {
           "name": "Grok 4.20.0309 Non Reasoning · >200k 输入",
-          "cachedInput": 2.67,
-          "input": 16.71,
-          "output": 33.43,
+          "cachedInput": 2.68,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309-non-reasoning",
           "canon": "grok-4.20.0309-non-reasoning"
@@ -1705,16 +1705,16 @@
           "name": "Grok 4.20.0309 Non Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
           "input": 8.36,
-          "output": 16.71,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309-non-reasoning",
           "canon": "grok-4.20.0309-non-reasoning"
         },
         {
           "name": "Grok 4.20.0309 Reasoning · >200k 输入",
-          "cachedInput": 2.67,
-          "input": 16.71,
-          "output": 33.43,
+          "cachedInput": 2.68,
+          "input": 16.73,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309-reasoning",
           "canon": "grok-4.20.0309-reasoning"
@@ -1723,7 +1723,7 @@
           "name": "Grok 4.20.0309 Reasoning · ≤200k 输入",
           "cachedInput": 1.34,
           "input": 8.36,
-          "output": 16.71,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "xai/grok-4.20-0309-reasoning",
           "canon": "grok-4.20.0309-reasoning"
@@ -1756,9 +1756,9 @@
         },
         {
           "name": "GPT-4.1",
-          "cachedInput": 3.34,
-          "input": 13.37,
-          "output": 53.49,
+          "cachedInput": 3.35,
+          "input": 13.38,
+          "output": 53.53,
           "kind": "usd",
           "sourceKey": "gpt-4.1",
           "canon": "gpt-4.1"
@@ -1766,8 +1766,8 @@
         {
           "name": "GPT-4.1 Mini",
           "cachedInput": 0.67,
-          "input": 2.67,
-          "output": 10.7,
+          "input": 2.68,
+          "output": 10.71,
           "kind": "usd",
           "sourceKey": "gpt-4.1-mini",
           "canon": "gpt-4.1-mini"
@@ -1776,7 +1776,7 @@
           "name": "GPT-4.1 Nano",
           "cachedInput": 0.2,
           "input": 0.67,
-          "output": 2.67,
+          "output": 2.68,
           "kind": "usd",
           "sourceKey": "openai/gpt-4.1-nano",
           "canon": "gpt-4.1-nano"
@@ -1784,8 +1784,8 @@
         {
           "name": "GPT-4o",
           "cachedInput": 8.36,
-          "input": 16.71,
-          "output": 66.86,
+          "input": 16.73,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-4o",
           "canon": "gpt-4o"
@@ -1803,7 +1803,7 @@
           "name": "GPT-5",
           "cachedInput": 0.84,
           "input": 8.36,
-          "output": 66.86,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "openai/gpt-5",
           "canon": "gpt-5"
@@ -1812,7 +1812,7 @@
           "name": "GPT-5 Mini",
           "cachedInput": 0.2,
           "input": 1.67,
-          "output": 13.37,
+          "output": 13.38,
           "kind": "usd",
           "sourceKey": "openai/gpt-5-mini",
           "canon": "gpt-5-mini"
@@ -1821,7 +1821,7 @@
           "name": "GPT-5 Nano",
           "cachedInput": 0.07,
           "input": 0.33,
-          "output": 2.67,
+          "output": 2.68,
           "kind": "usd",
           "sourceKey": "openai/gpt-5-nano",
           "canon": "gpt-5-nano"
@@ -1830,7 +1830,7 @@
           "name": "GPT-5.1",
           "cachedInput": 0.84,
           "input": 8.36,
-          "output": 66.86,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-5.1",
           "canon": "gpt-5.1"
@@ -1839,7 +1839,7 @@
           "name": "GPT-5.1 Codex",
           "cachedInput": 0.87,
           "input": 8.36,
-          "output": 66.86,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.1-codex",
           "canon": "gpt-5.1-codex"
@@ -1848,7 +1848,7 @@
           "name": "GPT-5.1 Codex Max",
           "cachedInput": 0.84,
           "input": 8.36,
-          "output": 66.86,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.1-codex-max",
           "canon": "gpt-5.1-codex-max"
@@ -1857,7 +1857,7 @@
           "name": "GPT-5.1 Codex Mini",
           "cachedInput": 0.2,
           "input": 1.67,
-          "output": 13.37,
+          "output": 13.38,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.1-codex-mini",
           "canon": "gpt-5.1-codex-mini"
@@ -1865,8 +1865,8 @@
         {
           "name": "GPT-5.2",
           "cachedInput": 1.17,
-          "input": 11.7,
-          "output": 93.6,
+          "input": 11.71,
+          "output": 93.68,
           "kind": "usd",
           "sourceKey": "gpt-5.2",
           "canon": "gpt-5.2"
@@ -1874,8 +1874,8 @@
         {
           "name": "GPT-5.2 Chat",
           "cachedInput": 1.17,
-          "input": 11.7,
-          "output": 93.6,
+          "input": 11.71,
+          "output": 93.68,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.2-chat",
           "canon": "gpt-5.2-chat"
@@ -1883,8 +1883,8 @@
         {
           "name": "GPT-5.2 Codex",
           "cachedInput": 1.17,
-          "input": 11.7,
-          "output": 93.6,
+          "input": 11.71,
+          "output": 93.68,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.2-codex",
           "canon": "gpt-5.2-codex"
@@ -1892,8 +1892,8 @@
         {
           "name": "GPT-5.2 Pro",
           "cachedInput": null,
-          "input": 140.4,
-          "output": 1123.2,
+          "input": 140.52,
+          "output": 1124.19,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.2-pro",
           "canon": "gpt-5.2-pro"
@@ -1901,17 +1901,17 @@
         {
           "name": "GPT-5.3 Codex",
           "cachedInput": 1.17,
-          "input": 11.7,
-          "output": 93.6,
+          "input": 11.71,
+          "output": 93.68,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.3-codex",
           "canon": "gpt-5.3-codex"
         },
         {
           "name": "GPT-5.4 · >272k 输入",
-          "cachedInput": 3.34,
-          "input": 33.43,
-          "output": 150.43,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 150.56,
           "kind": "usd",
           "sourceKey": "gpt-5.4",
           "canon": "gpt-5.4"
@@ -1919,8 +1919,8 @@
         {
           "name": "GPT-5.4 · ≤272k 输入",
           "cachedInput": 1.67,
-          "input": 16.71,
-          "output": 100.29,
+          "input": 16.73,
+          "output": 100.37,
           "kind": "usd",
           "sourceKey": "gpt-5.4",
           "canon": "gpt-5.4"
@@ -1928,8 +1928,8 @@
         {
           "name": "GPT-5.4 Mini",
           "cachedInput": 0.5,
-          "input": 5.01,
-          "output": 30.09,
+          "input": 5.02,
+          "output": 30.11,
           "kind": "usd",
           "sourceKey": "gpt-5.4-mini",
           "canon": "gpt-5.4-mini"
@@ -1946,8 +1946,8 @@
         {
           "name": "GPT-5.4 Pro · >272k 输入",
           "cachedInput": null,
-          "input": 401.14,
-          "output": 1805.14,
+          "input": 401.5,
+          "output": 1806.73,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.4-pro",
           "canon": "gpt-5.4-pro"
@@ -1955,8 +1955,8 @@
         {
           "name": "GPT-5.4 Pro · ≤272k 输入",
           "cachedInput": null,
-          "input": 200.57,
-          "output": 1203.43,
+          "input": 200.75,
+          "output": 1204.49,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.4-pro",
           "canon": "gpt-5.4-pro"
@@ -1964,17 +1964,17 @@
         {
           "name": "GPT-5.5 · >272k 输入",
           "cachedInput": 6.69,
-          "input": 66.86,
-          "output": 300.86,
+          "input": 66.92,
+          "output": 301.12,
           "kind": "usd",
           "sourceKey": "gpt-5.5",
           "canon": "gpt-5.5"
         },
         {
           "name": "GPT-5.5 · ≤272k 输入",
-          "cachedInput": 3.34,
-          "input": 33.43,
-          "output": 200.57,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 200.75,
           "kind": "usd",
           "sourceKey": "gpt-5.5",
           "canon": "gpt-5.5"
@@ -1982,8 +1982,8 @@
         {
           "name": "GPT-5.5 Pro · >272k 输入",
           "cachedInput": null,
-          "input": 401.14,
-          "output": 1805.14,
+          "input": 401.5,
+          "output": 1806.73,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.5-pro",
           "canon": "gpt-5.5-pro"
@@ -1991,8 +1991,8 @@
         {
           "name": "GPT-5.5 Pro · ≤272k 输入",
           "cachedInput": null,
-          "input": 200.57,
-          "output": 1203.43,
+          "input": 200.75,
+          "output": 1204.49,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.5-pro",
           "canon": "gpt-5.5-pro"
@@ -2000,17 +2000,17 @@
         {
           "name": "GPT-5.6 · >272k 输入",
           "cachedInput": 6.69,
-          "input": 66.86,
-          "output": 300.86,
+          "input": 66.92,
+          "output": 301.12,
           "kind": "usd",
           "sourceKey": "gpt-5.6",
           "canon": "gpt-5.6"
         },
         {
           "name": "GPT-5.6 · ≤272k 输入",
-          "cachedInput": 3.34,
-          "input": 33.43,
-          "output": 200.57,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 200.75,
           "kind": "usd",
           "sourceKey": "gpt-5.6",
           "canon": "gpt-5.6"
@@ -2018,8 +2018,8 @@
         {
           "name": "GPT-5.6 Luna · >272k 输入",
           "cachedInput": 0.27,
-          "input": 2.67,
-          "output": 12.03,
+          "input": 2.68,
+          "output": 12.04,
           "kind": "usd",
           "sourceKey": "gpt-5.6-luna",
           "canon": "gpt-5.6-luna"
@@ -2028,7 +2028,7 @@
           "name": "GPT-5.6 Luna · ≤272k 输入",
           "cachedInput": 0.13,
           "input": 1.34,
-          "output": 8.02,
+          "output": 8.03,
           "kind": "usd",
           "sourceKey": "gpt-5.6-luna",
           "canon": "gpt-5.6-luna"
@@ -2036,8 +2036,8 @@
         {
           "name": "GPT-5.6 Luna Pro · >272k 输入",
           "cachedInput": 0.27,
-          "input": 2.67,
-          "output": 12.03,
+          "input": 2.68,
+          "output": 12.04,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.6-luna-pro",
           "canon": "gpt-5.6-luna-pro"
@@ -2046,7 +2046,7 @@
           "name": "GPT-5.6 Luna Pro · ≤272k 输入",
           "cachedInput": 0.13,
           "input": 1.34,
-          "output": 8.02,
+          "output": 8.03,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.6-luna-pro",
           "canon": "gpt-5.6-luna-pro"
@@ -2054,17 +2054,17 @@
         {
           "name": "GPT-5.6 Sol · >272k 输入",
           "cachedInput": 6.69,
-          "input": 66.86,
-          "output": 300.86,
+          "input": 66.92,
+          "output": 301.12,
           "kind": "usd",
           "sourceKey": "gpt-5.6-sol",
           "canon": "gpt-5.6-sol"
         },
         {
           "name": "GPT-5.6 Sol · ≤272k 输入",
-          "cachedInput": 3.34,
-          "input": 33.43,
-          "output": 200.57,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 200.75,
           "kind": "usd",
           "sourceKey": "gpt-5.6-sol",
           "canon": "gpt-5.6-sol"
@@ -2072,26 +2072,26 @@
         {
           "name": "GPT-5.6 Sol Pro · >272k 输入",
           "cachedInput": 6.69,
-          "input": 66.86,
-          "output": 300.86,
+          "input": 66.92,
+          "output": 301.12,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.6-sol-pro",
           "canon": "gpt-5.6-sol-pro"
         },
         {
           "name": "GPT-5.6 Sol Pro · ≤272k 输入",
-          "cachedInput": 3.34,
-          "input": 33.43,
-          "output": 200.57,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 200.75,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.6-sol-pro",
           "canon": "gpt-5.6-sol-pro"
         },
         {
           "name": "GPT-5.6 Terra · >272k 输入",
-          "cachedInput": 2.67,
-          "input": 26.74,
-          "output": 120.34,
+          "cachedInput": 2.68,
+          "input": 26.77,
+          "output": 120.45,
           "kind": "usd",
           "sourceKey": "gpt-5.6-terra",
           "canon": "gpt-5.6-terra"
@@ -2099,17 +2099,17 @@
         {
           "name": "GPT-5.6 Terra · ≤272k 输入",
           "cachedInput": 1.34,
-          "input": 13.37,
-          "output": 80.23,
+          "input": 13.38,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "gpt-5.6-terra",
           "canon": "gpt-5.6-terra"
         },
         {
           "name": "GPT-5.6 Terra Pro · >272k 输入",
-          "cachedInput": 2.67,
-          "input": 26.74,
-          "output": 120.34,
+          "cachedInput": 2.68,
+          "input": 26.77,
+          "output": 120.45,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.6-terra-pro",
           "canon": "gpt-5.6-terra-pro"
@@ -2117,17 +2117,17 @@
         {
           "name": "GPT-5.6 Terra Pro · ≤272k 输入",
           "cachedInput": 1.34,
-          "input": 13.37,
-          "output": 80.23,
+          "input": 13.38,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "openai/gpt-5.6-terra-pro",
           "canon": "gpt-5.6-terra-pro"
         },
         {
           "name": "GPT-6 Astra · >272k 输入",
-          "cachedInput": 13.37,
-          "input": 133.71,
-          "output": 501.43,
+          "cachedInput": 13.38,
+          "input": 133.83,
+          "output": 501.87,
           "kind": "usd",
           "sourceKey": "gpt-6-astra",
           "canon": "gpt-6-astra"
@@ -2135,17 +2135,17 @@
         {
           "name": "GPT-6 Astra · ≤272k 输入",
           "cachedInput": 6.69,
-          "input": 66.86,
-          "output": 334.29,
+          "input": 66.92,
+          "output": 334.58,
           "kind": "usd",
           "sourceKey": "gpt-6-astra",
           "canon": "gpt-6-astra"
         },
         {
           "name": "GPT-6 Astra Pro · >272k 输入",
-          "cachedInput": 13.37,
-          "input": 133.71,
-          "output": 501.43,
+          "cachedInput": 13.38,
+          "input": 133.83,
+          "output": 501.87,
           "kind": "usd",
           "sourceKey": "openai/gpt-6-astra-pro",
           "canon": "gpt-6-astra-pro"
@@ -2153,8 +2153,8 @@
         {
           "name": "GPT-6 Astra Pro · ≤272k 输入",
           "cachedInput": 6.69,
-          "input": 66.86,
-          "output": 334.29,
+          "input": 66.92,
+          "output": 334.58,
           "kind": "usd",
           "sourceKey": "openai/gpt-6-astra-pro",
           "canon": "gpt-6-astra-pro"
@@ -2163,7 +2163,7 @@
           "name": "GPT-6 Luna · >272k 输入",
           "cachedInput": 0.13,
           "input": 1.34,
-          "output": 5.01,
+          "output": 5.02,
           "kind": "usd",
           "sourceKey": "gpt-6-luna",
           "canon": "gpt-6-luna"
@@ -2172,7 +2172,7 @@
           "name": "GPT-6 Luna · ≤272k 输入",
           "cachedInput": 0.07,
           "input": 0.67,
-          "output": 3.34,
+          "output": 3.35,
           "kind": "usd",
           "sourceKey": "gpt-6-luna",
           "canon": "gpt-6-luna"
@@ -2181,7 +2181,7 @@
           "name": "GPT-6 Luna Pro · >272k 输入",
           "cachedInput": 0.13,
           "input": 1.34,
-          "output": 5.01,
+          "output": 5.02,
           "kind": "usd",
           "sourceKey": "openai/gpt-6-luna-pro",
           "canon": "gpt-6-luna-pro"
@@ -2190,16 +2190,16 @@
           "name": "GPT-6 Luna Pro · ≤272k 输入",
           "cachedInput": 0.07,
           "input": 0.67,
-          "output": 3.34,
+          "output": 3.35,
           "kind": "usd",
           "sourceKey": "openai/gpt-6-luna-pro",
           "canon": "gpt-6-luna-pro"
         },
         {
           "name": "GPT-6 Sol · >272k 输入",
-          "cachedInput": 2.67,
-          "input": 26.74,
-          "output": 100.29,
+          "cachedInput": 2.68,
+          "input": 26.77,
+          "output": 100.37,
           "kind": "usd",
           "sourceKey": "gpt-6-sol",
           "canon": "gpt-6-sol"
@@ -2207,17 +2207,17 @@
         {
           "name": "GPT-6 Sol · ≤272k 输入",
           "cachedInput": 1.34,
-          "input": 13.37,
-          "output": 66.86,
+          "input": 13.38,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-6-sol",
           "canon": "gpt-6-sol"
         },
         {
           "name": "GPT-6 Sol Pro · >272k 输入",
-          "cachedInput": 2.67,
-          "input": 26.74,
-          "output": 100.29,
+          "cachedInput": 2.68,
+          "input": 26.77,
+          "output": 100.37,
           "kind": "usd",
           "sourceKey": "openai/gpt-6-sol-pro",
           "canon": "gpt-6-sol-pro"
@@ -2225,8 +2225,8 @@
         {
           "name": "GPT-6 Sol Pro · ≤272k 输入",
           "cachedInput": 1.34,
-          "input": 13.37,
-          "output": 66.86,
+          "input": 13.38,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "openai/gpt-6-sol-pro",
           "canon": "gpt-6-sol-pro"
@@ -2234,8 +2234,8 @@
         {
           "name": "GPT-6.1 Sol · >272k 输入",
           "cachedInput": 1.34,
-          "input": 26.74,
-          "output": 100.29,
+          "input": 26.77,
+          "output": 100.37,
           "kind": "usd",
           "sourceKey": "gpt-6.1-sol",
           "canon": "gpt-6.1-sol"
@@ -2243,8 +2243,8 @@
         {
           "name": "GPT-6.1 Sol · ≤272k 输入",
           "cachedInput": 0.67,
-          "input": 13.37,
-          "output": 66.86,
+          "input": 13.38,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-6.1-sol",
           "canon": "gpt-6.1-sol"
@@ -2252,8 +2252,8 @@
         {
           "name": "GPT-6.1 Sol Pro · >272k 输入",
           "cachedInput": 1.34,
-          "input": 26.74,
-          "output": 100.29,
+          "input": 26.77,
+          "output": 100.37,
           "kind": "usd",
           "sourceKey": "openai/gpt-6.1-sol-pro",
           "canon": "gpt-6.1-sol-pro"
@@ -2261,8 +2261,8 @@
         {
           "name": "GPT-6.1 Sol Pro · ≤272k 输入",
           "cachedInput": 0.67,
-          "input": 13.37,
-          "output": 66.86,
+          "input": 13.38,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "openai/gpt-6.1-sol-pro",
           "canon": "gpt-6.1-sol-pro"
@@ -2270,8 +2270,8 @@
         {
           "name": "GPT-6.1 Terra · >272k 输入",
           "cachedInput": 0.67,
-          "input": 13.37,
-          "output": 50.14,
+          "input": 13.38,
+          "output": 50.19,
           "kind": "usd",
           "sourceKey": "gpt-6.1-terra",
           "canon": "gpt-6.1-terra"
@@ -2280,7 +2280,7 @@
           "name": "GPT-6.1 Terra · ≤272k 输入",
           "cachedInput": 0.33,
           "input": 6.69,
-          "output": 33.43,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "gpt-6.1-terra",
           "canon": "gpt-6.1-terra"
@@ -2288,8 +2288,8 @@
         {
           "name": "GPT-6.1 Terra Pro · >272k 输入",
           "cachedInput": 0.67,
-          "input": 13.37,
-          "output": 50.14,
+          "input": 13.38,
+          "output": 50.19,
           "kind": "usd",
           "sourceKey": "openai/gpt-6.1-terra-pro",
           "canon": "gpt-6.1-terra-pro"
@@ -2298,7 +2298,7 @@
           "name": "GPT-6.1 Terra Pro · ≤272k 输入",
           "cachedInput": 0.33,
           "input": 6.69,
-          "output": 33.43,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "openai/gpt-6.1-terra-pro",
           "canon": "gpt-6.1-terra-pro"
@@ -2306,17 +2306,17 @@
         {
           "name": "GPT-6.2 Astra · >272k 输入",
           "cachedInput": 5.35,
-          "input": 106.97,
-          "output": 401.14,
+          "input": 107.07,
+          "output": 401.5,
           "kind": "usd",
           "sourceKey": "gpt-6.2-astra",
           "canon": "gpt-6.2-astra"
         },
         {
           "name": "GPT-6.2 Astra · ≤272k 输入",
-          "cachedInput": 2.67,
-          "input": 53.49,
-          "output": 267.43,
+          "cachedInput": 2.68,
+          "input": 53.53,
+          "output": 267.66,
           "kind": "usd",
           "sourceKey": "gpt-6.2-astra",
           "canon": "gpt-6.2-astra"
@@ -2324,17 +2324,17 @@
         {
           "name": "GPT-6.2 Astra Pro · >272k 输入",
           "cachedInput": 5.35,
-          "input": 106.97,
-          "output": 401.14,
+          "input": 107.07,
+          "output": 401.5,
           "kind": "usd",
           "sourceKey": "openai/gpt-6.2-astra-pro",
           "canon": "gpt-6.2-astra-pro"
         },
         {
           "name": "GPT-6.2 Astra Pro · ≤272k 输入",
-          "cachedInput": 2.67,
-          "input": 53.49,
-          "output": 267.43,
+          "cachedInput": 2.68,
+          "input": 53.53,
+          "output": 267.66,
           "kind": "usd",
           "sourceKey": "openai/gpt-6.2-astra-pro",
           "canon": "gpt-6.2-astra-pro"
@@ -2342,8 +2342,8 @@
         {
           "name": "GPT-6.2 Sol · >272k 输入",
           "cachedInput": 1.34,
-          "input": 26.74,
-          "output": 100.29,
+          "input": 26.77,
+          "output": 100.37,
           "kind": "usd",
           "sourceKey": "gpt-6.2-sol",
           "canon": "gpt-6.2-sol"
@@ -2351,8 +2351,8 @@
         {
           "name": "GPT-6.2 Sol · ≤272k 输入",
           "cachedInput": 0.67,
-          "input": 13.37,
-          "output": 66.86,
+          "input": 13.38,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "gpt-6.2-sol",
           "canon": "gpt-6.2-sol"
@@ -2360,8 +2360,8 @@
         {
           "name": "GPT-6.2 Sol Pro · >272k 输入",
           "cachedInput": 1.34,
-          "input": 26.74,
-          "output": 100.29,
+          "input": 26.77,
+          "output": 100.37,
           "kind": "usd",
           "sourceKey": "openai/gpt-6.2-sol-pro",
           "canon": "gpt-6.2-sol-pro"
@@ -2369,8 +2369,8 @@
         {
           "name": "GPT-6.2 Sol Pro · ≤272k 输入",
           "cachedInput": 0.67,
-          "input": 13.37,
-          "output": 66.86,
+          "input": 13.38,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "openai/gpt-6.2-sol-pro",
           "canon": "gpt-6.2-sol-pro"
@@ -2378,17 +2378,17 @@
         {
           "name": "GPT-6.3 Astra · >272k 输入",
           "cachedInput": 5.35,
-          "input": 106.97,
-          "output": 401.14,
+          "input": 107.07,
+          "output": 401.5,
           "kind": "usd",
           "sourceKey": "gpt-6.3-astra",
           "canon": "gpt-6.3-astra"
         },
         {
           "name": "GPT-6.3 Astra · ≤272k 输入",
-          "cachedInput": 2.67,
-          "input": 53.49,
-          "output": 267.43,
+          "cachedInput": 2.68,
+          "input": 53.53,
+          "output": 267.66,
           "kind": "usd",
           "sourceKey": "gpt-6.3-astra",
           "canon": "gpt-6.3-astra"
@@ -2404,8 +2404,8 @@
         {
           "name": "Claude Fable 5",
           "cachedInput": 6.69,
-          "input": 66.86,
-          "output": 334.29,
+          "input": 66.92,
+          "output": 334.58,
           "kind": "usd",
           "sourceKey": "claude-fable-5",
           "canon": "claude-fable-5"
@@ -2413,8 +2413,8 @@
         {
           "name": "Claude Fable 5.1",
           "cachedInput": 1.67,
-          "input": 66.86,
-          "output": 334.29,
+          "input": 66.92,
+          "output": 334.58,
           "kind": "usd",
           "sourceKey": "claude-fable-5-1",
           "canon": "claude-fable-5.1"
@@ -2422,8 +2422,8 @@
         {
           "name": "Claude Fable 5.2",
           "cachedInput": 1.34,
-          "input": 53.49,
-          "output": 267.43,
+          "input": 53.53,
+          "output": 267.66,
           "kind": "usd",
           "sourceKey": "claude-fable-5-2",
           "canon": "claude-fable-5.2"
@@ -2432,7 +2432,7 @@
           "name": "Claude Haiku 4.5",
           "cachedInput": 0.67,
           "input": 6.69,
-          "output": 33.43,
+          "output": 33.46,
           "kind": "usd",
           "sourceKey": "claude-haiku-4-5-20251001",
           "canon": "claude-haiku-4.5"
@@ -2440,8 +2440,8 @@
         {
           "name": "Claude Haiku 5.5 · >100k 输入",
           "cachedInput": 0.33,
-          "input": 3.34,
-          "output": 16.71,
+          "input": 3.35,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "claude-haiku-5-5",
           "canon": "claude-haiku-5.5"
@@ -2450,7 +2450,7 @@
           "name": "Claude Haiku 5.5 · ≤100k 输入",
           "cachedInput": 0.07,
           "input": 0.67,
-          "output": 3.34,
+          "output": 3.35,
           "kind": "usd",
           "sourceKey": "claude-haiku-5-5",
           "canon": "claude-haiku-5.5"
@@ -2458,8 +2458,8 @@
         {
           "name": "Claude Mythos 5",
           "cachedInput": 6.69,
-          "input": 66.86,
-          "output": 334.29,
+          "input": 66.92,
+          "output": 334.58,
           "kind": "usd",
           "sourceKey": "claude-mythos-5",
           "canon": "claude-mythos-5"
@@ -2467,8 +2467,8 @@
         {
           "name": "Claude Mythos 5.1",
           "cachedInput": 1.67,
-          "input": 66.86,
-          "output": 334.29,
+          "input": 66.92,
+          "output": 334.58,
           "kind": "usd",
           "sourceKey": "claude-mythos-5-1",
           "canon": "claude-mythos-5.1"
@@ -2476,8 +2476,8 @@
         {
           "name": "Claude Mythos 5.2",
           "cachedInput": 1.34,
-          "input": 53.49,
-          "output": 267.43,
+          "input": 53.53,
+          "output": 267.66,
           "kind": "usd",
           "sourceKey": "claude-mythos-5-2",
           "canon": "claude-mythos-5.2"
@@ -2485,62 +2485,62 @@
         {
           "name": "Claude Mythos Preview",
           "cachedInput": 6.69,
-          "input": 66.86,
-          "output": 334.29,
+          "input": 66.92,
+          "output": 334.58,
           "kind": "usd",
           "sourceKey": "claude-mythos-preview",
           "canon": "claude-mythos-preview"
         },
         {
           "name": "Claude Opus 4.1",
-          "cachedInput": 10.03,
-          "input": 100.29,
-          "output": 501.43,
+          "cachedInput": 10.04,
+          "input": 100.37,
+          "output": 501.87,
           "kind": "usd",
           "sourceKey": "anthropic/claude-opus-4.1",
           "canon": "claude-opus-4.1"
         },
         {
           "name": "Claude Opus 4.5",
-          "cachedInput": 3.34,
-          "input": 33.43,
-          "output": 167.14,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 167.29,
           "kind": "usd",
           "sourceKey": "claude-opus-4-5-20251101",
           "canon": "claude-opus-4.5"
         },
         {
           "name": "Claude Opus 4.6",
-          "cachedInput": 3.34,
-          "input": 33.43,
-          "output": 167.14,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 167.29,
           "kind": "usd",
           "sourceKey": "claude-opus-4-6",
           "canon": "claude-opus-4.6"
         },
         {
           "name": "Claude Opus 4.7",
-          "cachedInput": 3.34,
-          "input": 33.43,
-          "output": 167.14,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 167.29,
           "kind": "usd",
           "sourceKey": "claude-opus-4-7",
           "canon": "claude-opus-4.7"
         },
         {
           "name": "Claude Opus 4.8",
-          "cachedInput": 3.34,
-          "input": 33.43,
-          "output": 167.14,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 167.29,
           "kind": "usd",
           "sourceKey": "claude-opus-4-8",
           "canon": "claude-opus-4.8"
         },
         {
           "name": "Claude Opus 5",
-          "cachedInput": 3.34,
-          "input": 33.43,
-          "output": 167.14,
+          "cachedInput": 3.35,
+          "input": 33.46,
+          "output": 167.29,
           "kind": "usd",
           "sourceKey": "claude-opus-5",
           "canon": "claude-opus-5"
@@ -2548,8 +2548,8 @@
         {
           "name": "Claude Opus 5.5",
           "cachedInput": 1.34,
-          "input": 26.74,
-          "output": 133.71,
+          "input": 26.77,
+          "output": 133.83,
           "kind": "usd",
           "sourceKey": "claude-opus-5-5",
           "canon": "claude-opus-5.5"
@@ -2557,8 +2557,8 @@
         {
           "name": "Claude Opus 5.6",
           "cachedInput": 1.34,
-          "input": 26.74,
-          "output": 133.71,
+          "input": 26.77,
+          "output": 133.83,
           "kind": "usd",
           "sourceKey": "claude-opus-5-6",
           "canon": "claude-opus-5.6"
@@ -2566,8 +2566,8 @@
         {
           "name": "Claude Sonnet 4.5",
           "cachedInput": 2.01,
-          "input": 20.06,
-          "output": 100.29,
+          "input": 20.07,
+          "output": 100.37,
           "kind": "usd",
           "sourceKey": "anthropic/claude-sonnet-4.5",
           "canon": "claude-sonnet-4.5"
@@ -2575,8 +2575,8 @@
         {
           "name": "Claude Sonnet 4.6",
           "cachedInput": 2.01,
-          "input": 20.06,
-          "output": 100.29,
+          "input": 20.07,
+          "output": 100.37,
           "kind": "usd",
           "sourceKey": "claude-sonnet-4-6",
           "canon": "claude-sonnet-4.6"
@@ -2584,8 +2584,8 @@
         {
           "name": "Claude Sonnet 5",
           "cachedInput": 1.34,
-          "input": 13.37,
-          "output": 66.86,
+          "input": 13.38,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "claude-sonnet-5",
           "canon": "claude-sonnet-5"
@@ -2593,8 +2593,8 @@
         {
           "name": "Claude Sonnet 5.5",
           "cachedInput": 0.67,
-          "input": 13.37,
-          "output": 66.86,
+          "input": 13.38,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "claude-sonnet-5-5",
           "canon": "claude-sonnet-5.5"
@@ -2602,8 +2602,8 @@
         {
           "name": "Claude Sonnet 5.6",
           "cachedInput": 0.67,
-          "input": 13.37,
-          "output": 66.86,
+          "input": 13.38,
+          "output": 66.92,
           "kind": "usd",
           "sourceKey": "claude-sonnet-5-6",
           "canon": "claude-sonnet-5.6"
@@ -2620,7 +2620,7 @@
           "name": "Gemini 2.5 Flash Preview 09.2025",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 16.71,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "gemini-2.5-flash-preview-09-2025",
           "canon": "gemini-2.5-flash-preview-09.2025"
@@ -2629,7 +2629,7 @@
           "name": "Gemini 2.5 Flash-Lite",
           "cachedInput": 0.07,
           "input": 0.67,
-          "output": 2.67,
+          "output": 2.68,
           "kind": "usd",
           "sourceKey": "gemini/gemini-2.5-flash-lite",
           "canon": "gemini-2.5-flash-lite"
@@ -2637,8 +2637,8 @@
         {
           "name": "Gemini 3 Flash Preview",
           "cachedInput": 0.33,
-          "input": 3.34,
-          "output": 20.06,
+          "input": 3.35,
+          "output": 20.07,
           "kind": "usd",
           "sourceKey": "gemini/gemini-3-flash-preview",
           "canon": "gemini-3-flash-preview"
@@ -2647,16 +2647,16 @@
           "name": "Gemini 3.1 Flash-Lite",
           "cachedInput": 0.17,
           "input": 1.67,
-          "output": 10.03,
+          "output": 10.04,
           "kind": "usd",
           "sourceKey": "gemini-3.1-flash-lite",
           "canon": "gemini-3.1-flash-lite"
         },
         {
           "name": "Gemini 3.1 Pro Preview · >200k 输入",
-          "cachedInput": 2.67,
-          "input": 26.74,
-          "output": 120.34,
+          "cachedInput": 2.68,
+          "input": 26.77,
+          "output": 120.45,
           "kind": "usd",
           "sourceKey": "gemini-3.1-pro-preview",
           "canon": "gemini-3.1-pro-preview"
@@ -2664,8 +2664,8 @@
         {
           "name": "Gemini 3.1 Pro Preview · ≤200k 输入",
           "cachedInput": 1.34,
-          "input": 13.37,
-          "output": 80.23,
+          "input": 13.38,
+          "output": 80.3,
           "kind": "usd",
           "sourceKey": "gemini-3.1-pro-preview",
           "canon": "gemini-3.1-pro-preview"
@@ -2673,8 +2673,8 @@
         {
           "name": "Gemini 3.5 Flash",
           "cachedInput": 1,
-          "input": 10.03,
-          "output": 60.17,
+          "input": 10.04,
+          "output": 60.22,
           "kind": "usd",
           "sourceKey": "gemini/gemini-3.5-flash",
           "canon": "gemini-3.5-flash"
@@ -2683,7 +2683,7 @@
           "name": "Gemini 3.5 Flash-Lite",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 16.71,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "gemini-3.5-flash-lite",
           "canon": "gemini-3.5-flash-lite"
@@ -2691,8 +2691,8 @@
         {
           "name": "Gemini 3.6 Flash",
           "cachedInput": 0.5,
-          "input": 5.01,
-          "output": 25.07,
+          "input": 5.02,
+          "output": 25.09,
           "kind": "usd",
           "sourceKey": "gemini/gemini-3.6-flash",
           "canon": "gemini-3.6-flash"
@@ -2700,8 +2700,8 @@
         {
           "name": "Gemini 3.7 Flash",
           "cachedInput": 0.5,
-          "input": 5.01,
-          "output": 25.07,
+          "input": 5.02,
+          "output": 25.09,
           "kind": "usd",
           "sourceKey": "gemini/gemini-3.7-flash",
           "canon": "gemini-3.7-flash"
@@ -2709,8 +2709,8 @@
         {
           "name": "Gemini 3.8 Flash",
           "cachedInput": 0.5,
-          "input": 5.01,
-          "output": 25.07,
+          "input": 5.02,
+          "output": 25.09,
           "kind": "usd",
           "sourceKey": "gemini/gemini-3.8-flash",
           "canon": "gemini-3.8-flash"
@@ -2718,8 +2718,8 @@
         {
           "name": "Gemini 4 Argon",
           "cachedInput": 1.34,
-          "input": 26.74,
-          "output": 133.71,
+          "input": 26.77,
+          "output": 133.83,
           "kind": "usd",
           "sourceKey": "google/gemini-4-argon",
           "canon": "gemini-4-argon"
@@ -2727,8 +2727,8 @@
         {
           "name": "Gemini 4 Carbon",
           "cachedInput": 1.34,
-          "input": 26.74,
-          "output": 133.71,
+          "input": 26.77,
+          "output": 133.83,
           "kind": "usd",
           "sourceKey": "gemini/gemini-4-carbon",
           "canon": "gemini-4-carbon"
@@ -2736,8 +2736,8 @@
         {
           "name": "Gemini 4 Hydrogen",
           "cachedInput": 0.5,
-          "input": 10.03,
-          "output": 50.14,
+          "input": 10.04,
+          "output": 50.19,
           "kind": "usd",
           "sourceKey": "gemini/gemini-4-hydrogen",
           "canon": "gemini-4-hydrogen"
@@ -2745,8 +2745,8 @@
         {
           "name": "Gemini 4 Neon",
           "cachedInput": 1,
-          "input": 20.06,
-          "output": 100.29,
+          "input": 20.07,
+          "output": 100.37,
           "kind": "usd",
           "sourceKey": "gemini/gemini-4-neon",
           "canon": "gemini-4-neon"
@@ -2755,7 +2755,7 @@
           "name": "Gemini Exp",
           "cachedInput": 0.2,
           "input": 2.01,
-          "output": 16.71,
+          "output": 16.73,
           "kind": "usd",
           "sourceKey": "gemini-exp-1206",
           "canon": "gemini-exp"
@@ -2763,8 +2763,8 @@
         {
           "name": "Gemini Helium",
           "cachedInput": 0.5,
-          "input": 10.03,
-          "output": 50.14,
+          "input": 10.04,
+          "output": 50.19,
           "kind": "usd",
           "sourceKey": "gemini/gemini-helium",
           "canon": "gemini-helium"
@@ -2772,8 +2772,8 @@
         {
           "name": "Gemini Omni 1.1 Flash",
           "cachedInput": null,
-          "input": 10.03,
-          "output": 60.17,
+          "input": 10.04,
+          "output": 60.22,
           "kind": "usd",
           "sourceKey": "google/gemini-omni-1.1-flash",
           "canon": "gemini-omni-1.1-flash"
@@ -2781,8 +2781,8 @@
         {
           "name": "Gemini Omni 1.2 Flash",
           "cachedInput": null,
-          "input": 10.03,
-          "output": 60.17,
+          "input": 10.04,
+          "output": 60.22,
           "kind": "usd",
           "sourceKey": "gemini/gemini-omni-1.2-flash",
           "canon": "gemini-omni-1.2-flash"
