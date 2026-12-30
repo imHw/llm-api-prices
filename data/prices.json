@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:56:31.486Z",
+  "updatedAt": "2026-12-30T19:46:43.769Z",
   "fx": {
     "rate": 6.682196,
     "updatedAt": "Wed, 30 Dec 2026 00:02:32 +0000"
@@ -1378,9 +1378,9 @@
         },
         {
           "name": "Qwen 3.30b A3b Instruct",
-          "cachedInput": null,
-          "input": 0.6,
-          "output": 2,
+          "cachedInput": 0.33,
+          "input": 0.67,
+          "output": 2.14,
           "kind": "usd",
           "sourceKey": "qwen/qwen3-30b-a3b-instruct-2507",
           "canon": "qwen3-30b-a3b-instruct"
