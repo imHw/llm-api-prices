@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:23:41.878Z",
+  "updatedAt": "2027-01-01T20:11:23.460Z",
   "fx": {
     "rate": 6.676298,
     "updatedAt": "Fri, 01 Jan 2027 00:02:31 +0000"
@@ -2690,9 +2690,9 @@
         },
         {
           "name": "Gemini 3.6 Flash",
-          "cachedInput": 0.5,
-          "input": 5.01,
-          "output": 25.04,
+          "cachedInput": 1,
+          "input": 10.01,
+          "output": 50.07,
           "kind": "usd",
           "sourceKey": "gemini/gemini-3.6-flash",
           "canon": "gemini-3.6-flash"
@@ -2708,9 +2708,9 @@
         },
         {
           "name": "Gemini 3.8 Flash",
-          "cachedInput": 0.5,
-          "input": 5.01,
-          "output": 25.04,
+          "cachedInput": 1,
+          "input": 10.01,
+          "output": 50.07,
           "kind": "usd",
           "sourceKey": "gemini/gemini-3.8-flash",
           "canon": "gemini-3.8-flash"
